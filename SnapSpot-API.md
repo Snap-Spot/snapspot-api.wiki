@@ -1,14 +1,23 @@
-# Auth
-AUTH
+## Auth
 
-# Member
+### 카카오 회원가입
 
-# Photographer
+### 카카오 로그인
 
-# Plan
+## Member
 
-# Spot
+### 일반 회원가입
 
-# SpotImage
+### 일반 로그인
 
-# Area
+### 계정 정보 조회
+
+## Photographer
+
+## Plan
+
+## Spot
+
+## SpotImage
+
+## Area
