@@ -24,7 +24,7 @@
   ```
 
 ## 일반 로그인
-* 아이디와 비밀번호를 입력하고 로그입 합니다.
+* 아이디와 비밀번호를 입력하고 로그인합니다.
 * Method: `POST`
 * URI: `/auth/signin`
 * Request Body
@@ -89,10 +89,10 @@
 
 # Photographer
 
-# Plan
-
 # Spot
 
 # SpotImage
 
 # Area
+
+# Plan
