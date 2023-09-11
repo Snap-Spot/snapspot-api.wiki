@@ -14,7 +14,7 @@
   }
   ```
 * Success Response
-  * HTTP Status Code: `201 Created` <br>
+  * HTTP Status Code: `201 Created`
   ```json
   {
       "nickname" : "traveler",
@@ -35,7 +35,7 @@
   }
   ```
 * Success Response
-  * HTTP Status Code: `201 Created` <br>
+  * HTTP Status Code: `201 Created`
   ```json
   {
       "email": "tourlover@gmail.com",
@@ -59,7 +59,7 @@
   }
   ```
 * Success Response
-  * HTTP Status Code: `201 Created` <br>
+  * HTTP Status Code: `201 Created`
   ```json
   {
       "nickname" : "happysnap",
@@ -80,7 +80,7 @@
   }
   ```
 * Success Response
-  * HTTP Status Code: `201 Created` <br>
+  * HTTP Status Code: `201 Created`
   ```json
   {
       "email" : "happysnap2020@gmail.com",
@@ -180,15 +180,76 @@
       "kakaoChannel" : "https://pf.kakao.com/_happySNAP",
       "naverBlog" : "https://blog.naver.com/happysnap",
       "homepage" : "https://happysnap.com",
-      "specialList" : ["우정스냅"],
+      "specialList" : ["FRIEND"],
       "tagList" : ["친구", "추억", "몽환적"],
       "unableDates" : ["2023-09-06", "2023-09-13", "2023-09-20", "2023-09-27"],
       "photographerImages" : ["photo1.jpg", "photo2.jpg", "photo3.jpg"]
   }
   ```
 * Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `201 Created`
   ```json
+  {
+      "member": {
+          "email": "happysnap@gmail.com",
+          "nickname": "happysnap",
+          "role": "ROLE_PHOTOGRAPHER"
+      },
+      "lowestPay": 50000,
+      "paymentImage": "payment.jpg",
+      "bio": "자연스러운 모습을 담아드려요",
+      "images": {
+          "urls": [
+              "photo1.jpg",
+              "photo2.jpg",
+              "photo3.jpg"
+          ]
+      },
+      "areas": [
+          {
+              "areaId": 1,
+              "metropolitan": "서울",
+              "city": "강남/역삼/삼성/논현"
+          },
+          {
+              "areaId": 2,
+              "metropolitan": "서울",
+              "city": "서초/신사/방배"
+          },
+          {
+              "areaId": 3,
+              "metropolitan": "서울",
+              "city": "잠실/신천"
+          }
+      ],
+      "unableSchedules": {
+          "unableDates": [
+              "2023-09-06T00:00:00",
+              "2023-09-13T00:00:00",
+              "2023-09-20T00:00:00",
+              "2023-09-27T00:00:00"
+          ]
+      },
+      "sns": {
+          "homepage": "https://happysnap.com",
+          "instagram": "happysnap_",
+          "kakaoChannel": "https://pf.kakao.com/_happySNAP",
+          "twitter": "happysnap_",
+          "naverBlog": "https://blog.naver.com/happysnap"
+      },
+      "specialList": {
+          "keywords": [
+              "FRIEND"
+          ]
+      },
+      "tags": {
+          "tags": [
+              "친구",
+              "추억",
+              "몽환적"
+          ]
+      }
+  }
   ```
 
 ## 작가 개별 조회
@@ -199,8 +260,70 @@
   ```json
   ```
 * Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `200 OK`
   ```json
+  {
+      "member": {
+          "email": "happysnap@gmail.com",
+          "nickname": "happysnap",
+          "role": "ROLE_PHOTOGRAPHER"
+      },
+      "photographerId" : 14,
+      "lowestPay": 50000,
+      "paymentImage": "payment.jpg",
+      "bio": "자연스러운 모습을 담아드려요",
+      "images": {
+          "urls": [
+              "photo1.jpg",
+              "photo2.jpg",
+              "photo3.jpg"
+          ]
+      },
+      "areas": [
+          {
+              "areaId": 1,
+              "metropolitan": "서울",
+              "city": "강남/역삼/삼성/논현"
+          },
+          {
+              "areaId": 2,
+              "metropolitan": "서울",
+              "city": "서초/신사/방배"
+          },
+          {
+              "areaId": 3,
+              "metropolitan": "서울",
+              "city": "잠실/신천"
+          }
+      ],
+      "unableSchedules": {
+          "unableDates": [
+              "2023-09-06T00:00:00",
+              "2023-09-13T00:00:00",
+              "2023-09-20T00:00:00",
+              "2023-09-27T00:00:00"
+          ]
+      },
+      "sns": {
+          "homepage": "https://happysnap.com",
+          "instagram": "happysnap_",
+          "kakaoChannel": "https://pf.kakao.com/_happySNAP",
+          "twitter": "happysnap_",
+          "naverBlog": "https://blog.naver.com/happysnap"
+      },
+      "specialList": {
+          "keywords": [
+              "FRIEND"
+          ]
+      },
+      "tags": {
+          "tags": [
+              "친구",
+              "추억",
+              "몽환적"
+          ]
+      }
+  }  
   ```
 
 ## 전체 작가 목록 조회
@@ -211,8 +334,73 @@
   ```json
   ```
 * Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `200 OK`
   ```json
+  [
+      {
+          "member": {
+              "email": "abcd@gmail.com",
+              "nickname": "abc",
+              "role": "ROLE_PHOTOGRAPHER"
+          },
+          "photographerId": 1,
+          "lowestPay": null,
+          "paymentImage": null,
+          "bio": null,
+          "images": {
+              "urls": []
+          },
+          "areas": [],
+          "unableSchedules": {
+              "unableDates": []
+          },
+          "sns": {
+              "homepage": null,
+              "instagram": null,
+              "kakaoChannel": null,
+              "twitter": null,
+              "naverBlog": null
+          },
+          "specialList": {
+              "keywords": []
+          },
+          "tags": {
+              "tags": []
+          }
+      },
+      {
+          "member": {
+              "email": "photo@gmail.com",
+              "nickname": "photo",
+              "role": "ROLE_PHOTOGRAPHER"
+          },
+          "photographerId": 2,
+          "lowestPay": null,
+          "paymentImage": null,
+          "bio": null,
+          "images": {
+              "urls": []
+          },
+          "areas": [],
+          "unableSchedules": {
+              "unableDates": []
+          },
+          "sns": {
+              "homepage": null,
+              "instagram": null,
+              "kakaoChannel": null,
+              "twitter": null,
+              "naverBlog": null
+          },
+          "specialList": {
+              "keywords": []
+          },
+          "tags": {
+              "tags": []
+          }
+      },
+      ...
+  ]
   ```
 
 ## 전문 분야로 작가 목록 조회
@@ -223,8 +411,73 @@
   ```json
   ```
 * Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `200 OK`
   ```json
+  {
+      "nicknameResult": [
+          {
+              "member": {
+                  "email": "yeji@email.com",
+                  "nickname": "예지3",
+                  "role": "ROLE_PHOTOGRAPHER"
+              },
+              "photographerId": 7,
+              "lowestPay": 230000,
+              "paymentImage": "https://test.image2.com",
+              "bio": "자기소개",
+              "images": {
+                  "urls": [
+                      "https://test.image3.com",
+                      "https://test.image4.com",
+                      "https://test.image6.com"
+                  ]
+              },
+              "areas": [
+                  {
+                      "areaId": 1,
+                      "metropolitan": "서울",
+                      "city": "강남/역삼/삼성/논현"
+                  },
+                  {
+                      "areaId": 5,
+                      "metropolitan": "서울",
+                      "city": "신림/서울대/사당/동작"
+                  },
+                  {
+                      "areaId": 6,
+                      "metropolitan": "서울",
+                      "city": "천호/길동/둔촌"
+                  }
+              ],
+              "unableSchedules": {
+                  "unableDates": [
+                      "2023-09-15T00:00:00"
+                  ]
+              },
+              "sns": {
+                  "homepage": "",
+                  "instagram": "instagram_123",
+                  "kakaoChannel": "kakao_new",
+                  "twitter": "twitter_123",
+                  "naverBlog": "naver_123"
+              },
+              "specialList": {
+                  "keywords": [
+                      "FRIEND",
+                      "COUPLE"
+                  ]
+              },
+              "tags": {
+                  "tags": [
+                      "자연",
+                      "벚꽃",
+                      "인생사진진"
+                  ]
+              }
+          }
+      ],
+      "areaResult": []
+  }
   ```
 
 ***
@@ -232,19 +485,22 @@
 # Spot
 
 ## 스팟 개별 조회
-*
+* 스팟 하나를 조회합니다.
 * Method: `GET`
 * URI: `/spots/{spotId}`
 * Request Body
   ```json
   ```
 * Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `200 OK`
   ```json
+  {
+  
+  }
   ```
 
 ## 테마로 스팟 목록 조회
-*
+* 테마를 기준으로 스팟을 목록 조회합니다.
 * Method: `GET`
 * URI: `/spots/theme`
 * Request Body
@@ -256,7 +512,7 @@
   ```
 
 ## 지역으로 스팟 목록 조회
-*
+* 지역을 기준으로 스팟을 목록 조회합니다.
 * Method: `GET`
 * URI: `/spots/area`
 * Request Body
@@ -268,7 +524,7 @@
   ```
 
 ## 스팟 이미지 조회
-*
+* 스팟 이미지를 조회합니다.
 * Method: `GET`
 * URI: `/images/{imageId}`
 * Request Body
@@ -280,7 +536,7 @@
   ```
 
 ## 지역 개별 조회
-*
+* 지역 하나를 조회합니다.
 * Method: `GET`
 * URI: `/areas/{areaId}`
 * Request Body
