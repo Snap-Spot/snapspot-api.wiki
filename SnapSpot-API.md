@@ -399,14 +399,14 @@
               "tags": []
           }
       },
-      ...
+      "..." 
   ]
   ```
 
 ## 전문 분야로 작가 목록 조회
 * 전문 분야별 작가 목록을 조회합니다.
 * Method: `GET`
-* URI: `/photographers/search`
+* URI: `/photographers/search?keyword={keyword}`
 * Request Body
   ```json
   ```
@@ -495,10 +495,15 @@
   * HTTP Status Code: `200 OK`
   ```json
   {
-  
+      "spotId": 1,
+      "name": "2012_비보이 R16 Korea",
+      "address": "서울 송파구 올림픽공원 올림픽홀",
+      "theme": null,
+      "images": []
   }
   ```
 
+<!--
 ## 테마로 스팟 목록 조회
 * 테마를 기준으로 스팟을 목록 조회합니다.
 * Method: `GET`
@@ -510,6 +515,7 @@
   * HTTP Status Code: ``
   ```json
   ```
+-->
 
 ## 지역으로 스팟 목록 조회
 * 지역을 기준으로 스팟을 목록 조회합니다.
@@ -517,22 +523,56 @@
 * URI: `/spots/area`
 * Request Body
   ```json
+  {
+      "areaId" : 17
+  }
   ```
 * Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `200 OK`
   ```json
+  [
+      {
+          "spotId": 7,
+          "name": "9.81 파크",
+          "address": "제주특별자치도 제주시 애월읍",
+          "theme": null,
+          "images": []
+      },
+      {
+          "spotId": 11,
+          "name": "애월 구엄리 돌염전",
+          "address": "제주특별자치도 제주시 애월읍",
+          "theme": null,
+          "images": []
+      }
+  ]
   ```
 
-## 스팟 이미지 조회
-* 스팟 이미지를 조회합니다.
+## 스팟 이미지 개별 조회
+* 스팟 이미지를 하나 조회합니다.
 * Method: `GET`
 * URI: `/images/{imageId}`
 * Request Body
   ```json
   ```
 * Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `200 OK`
   ```json
+  {
+      "imageId": 1,
+      "spot": {
+          "spotId": 1,
+          "area": {
+              "areaId": 1,
+              "metropolitan": "서울",
+              "city": "강남/역삼/삼성/논현"
+          },
+          "name": "2012_비보이 R16 Korea",
+          "address": "서울 송파구 올림픽공원 올림픽홀",
+          "theme": null
+      },
+      "image": null
+  }
   ```
 
 ## 지역 개별 조회
@@ -543,8 +583,13 @@
   ```json
   ```
 * Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `200 OK`
   ```json
+  {
+      "areaId": 1,
+      "metropolitan": "서울",
+      "city": "강남/역삼/삼성/논현"
+  }
   ```
 
 ***
