@@ -117,8 +117,8 @@
 
 # Photographer
 
-## 작가 계정 정보 조회
-* 토큰으로 작가 계정 정보를 조회합니다.
+## 사진 작가 계정 정보 조회
+* 토큰으로 사진 작가 계정 정보를 조회합니다.
 * Method: `GET`
 * URI: `/photographers/me`
 * Request Body <br>
@@ -161,8 +161,8 @@
   }
   ```
 
-## 작가 프로필 수정
-* 작가 프로필 정보를 수정합니다.
+## 사진 작가 프로필 수정
+* 사진 작가 프로필 정보를 수정합니다.
 * Method: `PUT`
 * URI: `/photographers/me`
 * Request Body <br>
@@ -187,7 +187,7 @@
   }
   ```
 * Success Response
-  * HTTP Status Code: `201 Created`
+  * HTTP Status Code: `200 OK`
   ```json
   {
       "member": {
@@ -252,8 +252,8 @@
   }
   ```
 
-## 작가 개별 조회
-* 작가 한 명을 조회합니다.
+## 사진 작가 개별 조회
+* 사진 작가 한 명을 조회합니다.
 * Method: `GET`
 * URI: `/photographers/{photographerId}`
 * Request Body
@@ -326,8 +326,8 @@
   }  
   ```
 
-## 전체 작가 목록 조회
-* 전체 작가 목록을 조회합니다.
+## 전체 사진 작가 목록 조회
+* 전체 사진 작가 목록을 조회합니다.
 * Method: `GET`
 * URI: `/photographers`
 * Request Body
@@ -403,8 +403,8 @@
   ]
   ```
 
-## 전문 분야로 작가 목록 조회
-* 전문 분야별 작가 목록을 조회합니다.
+## 전문 분야로 사진 작가 목록 조회
+* 전문 분야별 사진 작가 목록을 조회합니다.
 * Method: `GET`
 * URI: `/photographers/search?keyword={keyword}`
 * Request Body
@@ -595,3 +595,5 @@
 ***
 
 # Plan
+
+
