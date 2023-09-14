@@ -1,3 +1,7 @@
+- 참고: [[React] Axios / 파일과 객체를 동시에 서버에 전송하기 / FormData](https://velog.io/@hsschoi/React-Axios-%ED%8C%8C%EC%9D%BC%EA%B3%BC-%EA%B0%9D%EC%B2%B4%EB%A5%BC-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%84%9C%EB%B2%84%EC%97%90-%EC%A0%84%EC%86%A1%ED%95%98%EA%B8%B0-FormData)
+
+***
+
 # Auth
 
 ## 일반 회원가입
