@@ -171,7 +171,7 @@
   {
       "nickname" : "행복스냅",
       "profileImage" : "profile.jpg",
-      "pyamentImage" : "payment.jpg",
+      "paymentImage" : "payment.jpg",
       "lowestPay" : 50000,
       "bio" : "자연스러운 모습을 담아드려요",
       "areaId" : [1, 2, 3],
