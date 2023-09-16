@@ -330,14 +330,19 @@
   }  
   ```
 
-## 전체 사진 작가 목록 조회
-* 전체 사진 작가 목록을 조회합니다.
+## 사진 작가 목록 조회
+* 지역, 전문분야, 가능일자를 조건으로 사진 작가 목록을 조회합니다.
 * Method: `GET`
 * URI: `/photographers`
+* Query Parameter (선택)
+  * areaId (지역 id, 숫자)
+  * special (전문분야, 문자)
+  * ableDate (가능일자, yyyy-MM-ddTHH:mm:ss)
 * Request Body
   ```json
   ```
 * Success Response
+  * URI: `/photographers`
   * HTTP Status Code: `200 OK`
   ```json
   [
@@ -406,6 +411,80 @@
       "..." 
   ]
   ```
+
+* Success Response
+  * URI: `/photographers?ableDate=2023-01-21T00:00:00&areaId=1&special=WEDDING`
+  * HTTP Status Code: `200 OK`
+  ```json
+  [
+      {
+          "member": {
+              "email": "gmaosdvcx@ewhain.net",
+              "nickname": "서니서니",
+              "profile": "https://test.image1.com",
+              "role": "ROLE_PHOTOGRAPHER"
+          },
+          "photographerId": 5,
+          "lowestPay": 5000,
+          "paymentImage": "https://test.image2.com",
+          "bio": "자기소개",
+          "images": {
+              "image1": "https://test.image3.com",
+              "image2": "https://test.image4.com",
+              "image3": "https://test.image5.com",
+              "image4": "https://test.image6.com",
+              "image5": "https://test.image7.com",
+              "image6": null,
+              "image7": null,
+              "image8": null,
+              "image9": null,
+              "image10": null
+          },
+          "areas": [
+              {
+                  "areaId": 1,
+                  "metropolitan": "서울",
+                  "city": "강남/역삼/삼성/논현"
+              },
+              {
+                  "areaId": 2,
+                  "metropolitan": "서울",
+                  "city": "서초/신사/방배"
+              },
+              {
+                  "areaId": 3,
+                  "metropolitan": "서울",
+                  "city": "잠실/신천"
+              }
+          ],
+          "unableSchedules": {
+              "unableDates": [
+                  "2023-01-18T11:22:33",
+                  "2023-01-19T00:00:00",
+                  "2023-01-20T00:00:00"
+              ]
+          },
+          "sns": {
+              "homepage": "home",
+              "instagram": "instagram123",
+              "kakaoChannel": "kakao",
+              "twitter": "twitter123",
+              "naverBlog": "naver"
+          },
+          "specialList": {
+              "keywords": [
+                  "WEDDING"
+              ]
+          },
+          "tags": {
+              "tag1": "웅냥",
+              "tag2": "발랄",
+              "tag3": "짱귀"
+          }
+      }
+  ]
+  ```
+
 
 ## 검색어로 사진 작가 목록 조회
 * 검색어에 해당하는 이름을 가지고 있거나, 검색어에 해당하는 지역에서 활동하는 사진 작가 목록을 조회합니다.
