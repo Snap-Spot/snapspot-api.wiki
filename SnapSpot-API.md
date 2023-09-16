@@ -14,7 +14,7 @@
       "role" : "ROLE_MEMBER",
       "email" : "tourlover@gmail.com",
       "nickname" : "traveler",
-      "password" : "traveler0809" 
+      "password" : "tourlover123" 
   }
   ```
 * Success Response
@@ -35,7 +35,7 @@
   ```json
   {
       "email" : "tourlover@gmail.com",
-      "password" : "traveler0809"
+      "password" : "tourlover123"
   }
   ```
 * Success Response
@@ -67,7 +67,7 @@
   ```json
   {
       "nickname" : "happysnap",
-      "email" : "happysnap2020@gmail.com",
+      "email" : "happysnap@gmail.com",
       "role" : "ROLE_PHOTOGRAPHER"
   }
   ```
@@ -87,7 +87,7 @@
   * HTTP Status Code: `201 Created`
   ```json
   {
-      "email" : "happysnap2020@gmail.com",
+      "email" : "happysnap@gmail.com",
       "token": {
           "accessToken": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwaG90b2xvdmVAZ21haWwuY29tIiwicm9sZSI6IlJPTEVfTUVNFSKLDJjkldjfkSALmcnkQxNzIxfQ.ZBobiIRrAyeTlRKRu0BCsfdjl_jkj24ljsodjf55LSQ",
           "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eysdfjlkEOXMXczMjF9.vVO8xEbzklkmnmzncbzCBNXMCiIgE1340tlW_5Q"
@@ -136,14 +136,24 @@
       "member": {
           "email": "happysnap@gmail.com",
           "nickname": "happysnap",
+        "profile": null,
           "role": "ROLE_PHOTOGRAPHER"
       },
-      "photographerId": 14,
+      "photographerId": 19,
       "lowestPay": null,
       "paymentImage": null,
       "bio": null,
       "images": {
-          "urls": []
+          "image1": null,
+          "image2": null,
+          "image3": null,
+          "image4": null,
+          "image5": null,
+          "image6": null,
+          "image7": null,
+          "image8": null,
+          "image9": null,
+          "image10": null
       },
       "areas": [],
       "unableSchedules": {
@@ -160,7 +170,9 @@
           "keywords": []
       },
       "tags": {
-          "tags": []
+          "tag1": null,
+          "tag2": null,
+          "tag3": null
       }
   }
   ```
@@ -174,20 +186,32 @@
   ```json
   {
       "nickname" : "행복스냅",
-      "profileImage" : "profile.jpg",
-      "paymentImage" : "payment.jpg",
+      "profileImage" : "https://test.profile.com",
+      "paymentImage" : "https://test.payment.com",
       "lowestPay" : 50000,
       "bio" : "자연스러운 모습을 담아드려요",
       "areaId" : [1, 2, 3],
-      "instagram" : "happysnap_",
-      "twitter" : "happysnap_",
-      "kakaoChannel" : "https://pf.kakao.com/_happySNAP",
-      "naverBlog" : "https://blog.naver.com/happysnap",
-      "homepage" : "https://happysnap.com",
+      "sns" : {
+          "instagram" : "happysnap_",
+          "twitter" : "happysnap_",
+          "kakaoChannel" : "https://pf.kakao.com/_happySNAP",
+          "naverBlog" : "https://blog.naver.com",
+          "homepage" : "https://happysnap.com"          
+       },
       "specialList" : ["FRIEND"],
-      "tagList" : ["친구", "추억", "몽환적"],
-      "unableDates" : ["2023-09-06", "2023-09-13", "2023-09-20", "2023-09-27"],
-      "photographerImages" : ["photo1.jpg", "photo2.jpg", "photo3.jpg"]
+      "tag" : {
+          "tag1" : "친구",
+          "tag2" : "추억",
+          "tag3" : "몽환적"
+      },
+      "unableDates" : ["2023-11-11T00:00:00"],
+      "image" : {
+          "image1" : "https://test.image1.com",
+          "image2" : "https://test.image2.com",
+          "image3" : "https://test.image3.com",
+          "image4" : "https://test.image4.com",
+          "image5" : "https://test.image5.com"
+      }
   }
   ```
 * Success Response
@@ -196,42 +220,30 @@
   {
       "member": {
           "email": "happysnap@gmail.com",
-          "nickname": "happysnap",
+          "nickname": "행복스냅",
+          "profile": "https://test.profile.com",
           "role": "ROLE_PHOTOGRAPHER"
       },
+      "photographerId": 19,
       "lowestPay": 50000,
-      "paymentImage": "payment.jpg",
+      "paymentImage": "https://test.payment.com",
       "bio": "자연스러운 모습을 담아드려요",
       "images": {
-          "urls": [
-              "photo1.jpg",
-              "photo2.jpg",
-              "photo3.jpg"
-          ]
+          "image1": "https://test.image1.com",
+          "image2": "https://test.image2.com",
+          "image3": "https://test.image3.com",
+          "image4": "https://test.image4.com",
+          "image5": "https://test.image5.com",
+          "image6": null,
+          "image7": null,
+          "image8": null,
+          "image9": null,
+          "image10": null
       },
-      "areas": [
-          {
-              "areaId": 1,
-              "metropolitan": "서울",
-              "city": "강남/역삼/삼성/논현"
-          },
-          {
-              "areaId": 2,
-              "metropolitan": "서울",
-              "city": "서초/신사/방배"
-          },
-          {
-              "areaId": 3,
-              "metropolitan": "서울",
-              "city": "잠실/신천"
-          }
-      ],
+      "areas": [],
       "unableSchedules": {
           "unableDates": [
-              "2023-09-06T00:00:00",
-              "2023-09-13T00:00:00",
-              "2023-09-20T00:00:00",
-              "2023-09-27T00:00:00"
+              "2023-11-11T00:00:00"
           ]
       },
       "sns": {
@@ -239,7 +251,7 @@
           "instagram": "happysnap_",
           "kakaoChannel": "https://pf.kakao.com/_happySNAP",
           "twitter": "happysnap_",
-          "naverBlog": "https://blog.naver.com/happysnap"
+          "naverBlog": "https://blog.naver.com"
       },
       "specialList": {
           "keywords": [
@@ -247,11 +259,9 @@
           ]
       },
       "tags": {
-          "tags": [
-              "친구",
-              "추억",
-              "몽환적"
-          ]
+          "tag1": "친구",
+          "tag2": "추억",
+          "tag3": "몽환적"
       }
   }
   ```
@@ -269,19 +279,25 @@
   {
       "member": {
           "email": "happysnap@gmail.com",
-          "nickname": "happysnap",
+          "nickname": "행복스냅",
+          "profile": "https://test.profile.com",
           "role": "ROLE_PHOTOGRAPHER"
       },
-      "photographerId" : 14,
+      "photographerId": 19,
       "lowestPay": 50000,
-      "paymentImage": "payment.jpg",
+      "paymentImage": "https://test.payment.com",
       "bio": "자연스러운 모습을 담아드려요",
       "images": {
-          "urls": [
-              "photo1.jpg",
-              "photo2.jpg",
-              "photo3.jpg"
-          ]
+          "image1": "https://test.image1.com",
+          "image2": "https://test.image2.com",
+          "image3": "https://test.image3.com",
+          "image4": "https://test.image4.com",
+          "image5": "https://test.image5.com",
+          "image6": null,
+          "image7": null,
+          "image8": null,
+          "image9": null,
+          "image10": null
       },
       "areas": [
           {
@@ -302,10 +318,7 @@
       ],
       "unableSchedules": {
           "unableDates": [
-              "2023-09-06T00:00:00",
-              "2023-09-13T00:00:00",
-              "2023-09-20T00:00:00",
-              "2023-09-27T00:00:00"
+              "2023-11-11T00:00:00"
           ]
       },
       "sns": {
@@ -313,7 +326,7 @@
           "instagram": "happysnap_",
           "kakaoChannel": "https://pf.kakao.com/_happySNAP",
           "twitter": "happysnap_",
-          "naverBlog": "https://blog.naver.com/happysnap"
+          "naverBlog": "https://blog.naver.com"
       },
       "specialList": {
           "keywords": [
@@ -321,13 +334,11 @@
           ]
       },
       "tags": {
-          "tags": [
-              "친구",
-              "추억",
-              "몽환적"
-          ]
-      }
-  }  
+          "tag1": "친구",
+          "tag2": "추억",
+          "tag3": "몽환적"
+      }  
+  }
   ```
 
 ## 사진 작가 목록 조회
@@ -348,8 +359,9 @@
   [
       {
           "member": {
-              "email": "abcd@gmail.com",
-              "nickname": "abc",
+              "email": "abdfdssew@gmail.com",
+              "nickname": "sunnasdfy",
+              "profile": null,
               "role": "ROLE_PHOTOGRAPHER"
           },
           "photographerId": 1,
@@ -357,7 +369,16 @@
           "paymentImage": null,
           "bio": null,
           "images": {
-              "urls": []
+              "image1": null,
+              "image2": null,
+              "image3": null,
+              "image4": null,
+              "image5": null,
+              "image6": null,
+              "image7": null,
+              "image8": null,
+              "image9": null,
+              "image10": null
           },
           "areas": [],
           "unableSchedules": {
@@ -371,16 +392,21 @@
               "naverBlog": null
           },
           "specialList": {
-              "keywords": []
+              "keywords": [
+                  "FAMILY"
+              ]
           },
           "tags": {
-              "tags": []
+              "tag1": null,
+              "tag2": null,
+              "tag3": null
           }
       },
       {
           "member": {
-              "email": "photo@gmail.com",
-              "nickname": "photo",
+              "email": "abdfwrsertdydssew@gmail.com",
+              "nickname": "sunnasrtdfgdfy",
+              "profile": null,
               "role": "ROLE_PHOTOGRAPHER"
           },
           "photographerId": 2,
@@ -388,7 +414,16 @@
           "paymentImage": null,
           "bio": null,
           "images": {
-              "urls": []
+              "image1": null,
+              "image2": null,
+              "image3": null,
+              "image4": null,
+              "image5": null,
+              "image6": null,
+              "image7": null,
+              "image8": null,
+              "image9": null,
+              "image10": null
           },
           "areas": [],
           "unableSchedules": {
@@ -402,18 +437,21 @@
               "naverBlog": null
           },
           "specialList": {
-              "keywords": []
+              "keywords": [
+                  "FAMILY"
+              ]
           },
           "tags": {
-              "tags": []
+              "tag1": null,
+              "tag2": null,
+              "tag3": null
           }
       },
       "..." 
   ]
   ```
-
 * Success Response
-  * URI: `/photographers?ableDate=2023-01-21T00:00:00&areaId=1&special=WEDDING`
+  * URI: `/photographers?areaId=1&special=WEDDING&ableDate=2023-11-01T00:00:00`
   * HTTP Status Code: `200 OK`
   ```json
   [
@@ -485,11 +523,12 @@
   ]
   ```
 
-
 ## 검색어로 사진 작가 목록 조회
 * 검색어에 해당하는 이름을 가지고 있거나, 검색어에 해당하는 지역에서 활동하는 사진 작가 목록을 조회합니다.
 * Method: `GET`
 * URI: `/photographers/search?keyword={keyword}`
+* Query Parameter
+  * keyword (검색어, 문자 및 숫자)
 * Request Body
   ```json
   ```
@@ -561,6 +600,41 @@
       ],
       "areaResult": []
   }
+  ```
+  
+## 사진 작가 이름 목록 조회
+* 모든 사진 작가 이름을 조회합니다.
+* Method: `GET`
+* URI: `/photographers/name`
+* Request Body <br>
+  ```json
+  ```
+* Success Response
+  * HTTP Status Code: `200 OK`
+  ```json
+  [
+      {
+          "photographerId": 1,
+          "nickname": "sunnasdfy"
+      },
+      {
+          "photographerId": 2,
+          "nickname": "sunnasrtdfgdfy"
+      },
+      {
+          "photographerId": 3,
+          "nickname": "sunnasrtdfgdfy"
+      },
+      {
+          "photographerId": 4,
+          "nickname": "sunnasrtdfgdfy"
+      },
+      {
+          "photographerId": 5,
+          "nickname": "서니서니"
+      },
+      "..."
+  ]
   ```
 
 ***
@@ -740,11 +814,11 @@
   Headers: Authorization
   ```json
   {
-      "photographerId" : 14,
-      "planDate" : "2022-11-10T12:30:00.400357",
-      "category" : "COUPLE",
-      "people" : 2,
-      "wishPlace" : "한강공원",
+      "photographerId" : 19,
+      "planDate" : "2022-11-01T14:00:00",
+      "category" : "FRIEND",
+      "people" : 4,
+      "wishPlace" : "이화여자대학교",
       "request" : "잘 부탁드립니다!"
   }
   ```
@@ -752,13 +826,14 @@
   * HTTP Status Code: `201 Created`
   ```json
   {
-      "planId": "57351f46-e6b7-4fd6-b826-174a71a71284",
-      "customer": 25,
-      "photographer": 14,
-      "planDate": "2022-11-10 12:30",
-      "category": "COUPLE",
-      "people": 2,
-      "wishPlace": "한강공원",
+      "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+      "customer": 21,
+      "photographer": 19,
+      "planDate": "2022-11-01T14:00:00",
+      "category": "FRIEND",
+      "people": 4,
+      "wishPlace": "이화여자대학교",
+      "price": null,
       "request": "잘 부탁드립니다!",
       "status": "REQUEST"
   }
@@ -872,11 +947,12 @@
 ## 스냅 사진 파일 전달
 * 사진 작가가 고객에게 스냅 사진 파일을 전달합니다.
 * Method: `PUT`
-* URI: `/plans/complete?file={file}&json={json}`
+* URI: `/plans/complete`
+
 * Request Body <br>
   Headers: Authorization
-  ```json
-  ```
+
+  ![img.png](img.png)
 * Success Response
   * HTTP Status Code: `200 OK`
   ```json
@@ -892,6 +968,7 @@
 
 # Review
 
+<!--
 ## 
 *
 * Method: ``
@@ -904,6 +981,7 @@
   * HTTP Status Code: ``
   ```json
   ```
+-->
 
 ***
 
