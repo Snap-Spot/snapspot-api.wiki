@@ -540,20 +540,26 @@
       "nicknameResult": [
           {
               "member": {
-                  "email": "yeji@email.com",
-                  "nickname": "예지3",
+                  "email": "gmaosdvcx@ewhain.net",
+                  "nickname": "서니서니",
+                  "profile": "https://test.image1.com",
                   "role": "ROLE_PHOTOGRAPHER"
               },
-              "photographerId": 7,
-              "lowestPay": 230000,
+              "photographerId": 5,
+              "lowestPay": 5000,
               "paymentImage": "https://test.image2.com",
               "bio": "자기소개",
               "images": {
-                  "urls": [
-                      "https://test.image3.com",
-                      "https://test.image4.com",
-                      "https://test.image6.com"
-                  ]
+                  "image1": "https://test.image3.com",
+                  "image2": "https://test.image4.com",
+                  "image3": "https://test.image5.com",
+                  "image4": "https://test.image6.com",
+                  "image5": "https://test.image7.com",
+                  "image6": null,
+                  "image7": null,
+                  "image8": null,
+                  "image9": null,
+                  "image10": null
               },
               "areas": [
                   {
@@ -562,40 +568,39 @@
                       "city": "강남/역삼/삼성/논현"
                   },
                   {
-                      "areaId": 5,
+                      "areaId": 2,
                       "metropolitan": "서울",
-                      "city": "신림/서울대/사당/동작"
+                      "city": "서초/신사/방배"
                   },
                   {
-                      "areaId": 6,
+                      "areaId": 3,
                       "metropolitan": "서울",
-                      "city": "천호/길동/둔촌"
+                      "city": "잠실/신천"
                   }
               ],
               "unableSchedules": {
                   "unableDates": [
-                      "2023-09-15T00:00:00"
+                      "2023-01-18T11:22:33",
+                      "2023-01-19T00:00:00",
+                      "2023-01-20T00:00:00"
                   ]
               },
               "sns": {
-                  "homepage": "",
-                  "instagram": "instagram_123",
-                  "kakaoChannel": "kakao_new",
-                  "twitter": "twitter_123",
-                  "naverBlog": "naver_123"
+                  "homepage": "home",
+                  "instagram": "instagram123",
+                  "kakaoChannel": "kakao",
+                  "twitter": "twitter123",
+                  "naverBlog": "naver"
               },
               "specialList": {
                   "keywords": [
-                      "FRIEND",
-                      "COUPLE"
-                  ]
+                      "WEDDING"
+                  ] 
               },
               "tags": {
-                  "tags": [
-                      "자연",
-                      "벚꽃",
-                      "인생사진진"
-                  ]
+                  "tag1": "웅냥",
+                  "tag2": "발랄",
+                  "tag3": "짱귀"
               }
           }
       ],
