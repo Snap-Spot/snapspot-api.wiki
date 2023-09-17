@@ -113,6 +113,7 @@
   {
       "email": "tourlover@gmail.com",
       "nickname": "traveler",
+      "profile" : null,
       "role": "ROLE_MEMBER"
   }
   ```
