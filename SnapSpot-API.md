@@ -1244,6 +1244,8 @@
 * URI: `/reviews/member`
 * Request Body <br>
   Headers: Authorization
+  ```json
+  ```
 * Success Response
 * HTTP Status Code: `200 OK`
 ```json
