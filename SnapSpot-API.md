@@ -1009,7 +1009,7 @@
 * Success Response
   * HTTP Status Code: `200 OK`
   ```json
-[
+  [
     {
         "reviewId": 1,
         "plan": {
@@ -1028,7 +1028,7 @@
         "image": "https://github.com/sunnyineverywhere",
         "comment": "https://github.com/sunnyineverywhere"
     }
-]
+  ]
   ```
 
 # Message
