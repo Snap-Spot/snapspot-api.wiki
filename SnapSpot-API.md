@@ -1133,7 +1133,7 @@
   }
   ```
  Success Response
-  * HTTP Status Code: ``
+  * HTTP Status Code: `201 Created`
   ```json
   [
       {
