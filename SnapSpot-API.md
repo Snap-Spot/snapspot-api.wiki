@@ -759,6 +759,14 @@
 
 # Plan
 
+## 사진 촬영 예약 개별 조회
+* 촬영 예약 개별 조회 기능입니다.
+* Method: `GET`
+* URI: `/plans/{planId}`
+* Request Body <br>
+  Headers: Authorization(필수)
+
+
 ## 고객 예약 내역 조회
 * 고객이 자신의 예약 내역을 모두 조회합니다.
 * Method: `GET`
@@ -768,21 +776,54 @@
   ```json
   ```
 * Success Response
-  * HTTP Status Code: `200 OK`
+* HTTP Status Code: `200 OK`
   ```json
-  [
-      {
-          "planId": "57351f46-e6b7-4fd6-b826-174a71a71284",
-          "customer": 25,
-          "photographer": 14,
-          "planDate": "2022-11-10 12:30",
-          "category": "COUPLE",
-          "people": 2,
-          "wishPlace": "한강공원",
-          "request": "잘 부탁드립니다!",
-          "status": "RESERVED"
-      }
-  ]
+  {
+    "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
+    "customer": 7,
+    "photographer": 1,
+    "planDate": "2023-09-15T12:30:00",
+    "category": "COUPLE",
+    "people": 2,
+    "wishPlace": "한강공원",
+    "request": "잘 부탁드립니다!",
+    "price": null,
+    "placeName": null,
+    "placeAddress": null,
+    "status": "DELIVERY",
+    "messages": [
+        {
+            "messageId": 1,
+            "isMine": true,
+            "sender": "MEMBER",
+            "contents": "hey"
+        },
+        {
+            "messageId": 2,
+            "isMine": true,
+            "sender": "MEMBER",
+            "contents": "hey"
+        },
+        {
+            "messageId": 3,
+            "isMine": true,
+            "sender": "MEMBER",
+            "contents": "hey"
+        },
+        {
+            "messageId": 4,
+            "isMine": false,
+            "sender": "PHOTOGRAPHER",
+            "contents": "hey"
+        },
+        {
+            "messageId": 5,
+            "isMine": false,
+            "sender": "PHOTOGRAPHER",
+            "contents": "나는야 사진작가"
+        }
+    ]
+  }
   ```
 
 ## 사진 작가 예약 내역 조회
