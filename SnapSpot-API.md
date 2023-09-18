@@ -1095,10 +1095,8 @@
 * 사진 작가가 고객에게 스냅 사진 파일을 전달합니다.
 * Method: `PUT`
 * URI: `/plans/complete`
-
 * Request Body <br>
   Headers: Authorization
-
   ![img.png](img.png)
 * Success Response
   * HTTP Status Code: `200 OK`
@@ -1162,11 +1160,9 @@
 * 사진 작가별 리뷰를 조회합니다.
 * Method: `GET`
 * URI: `/reviews/photographer/{photographerId}`
-
 * Request Body
   ```json
   ```
-
 * Success Response
 * HTTP Status Code: `200 OK`
   ```json
@@ -1246,10 +1242,8 @@
 * 사용자가 작성한 리뷰를 전체조회합니다.
 * Method: `GET`
 * URI: `/reviews/member`
-
 * Request Body <br>
   Headers: Authorization
-
 * Success Response
 * HTTP Status Code: `200 OK`
 ```json
