@@ -1114,11 +1114,11 @@
 ***
 
 # Review
-## 
- Method: `POST`
-
- URI: `/reviews`
- Request Body <br>
+## 리뷰 작성
+* 고객이 리뷰를 작성합니다.
+* Method: `POST`
+* URI: `/reviews`
+* Request Body <br>
   Headers: Authorization
   ```json
   ```
@@ -1134,7 +1134,26 @@
  Success Response
   * HTTP Status Code: ``
   ```json
-
+  [
+      {
+          "reviewId": 1,
+          "plan": {
+              "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
+              "customer": 7,
+              "photographer": 1,
+              "planDate": "2023-09-15T12:30:00",
+              "category": "COUPLE",
+              "people": 2,
+              "wishPlace": "한강공원",
+              "price": null,
+              "request": "잘 부탁드립니다!",
+              "status": "DELIVERY"
+          },
+          "score": 5,
+          "image": "https://github.com/sunnyineverywhere",
+          "comment": "https://github.com/sunnyineverywhere"
+      }
+  ]
   ```
 
 ***
