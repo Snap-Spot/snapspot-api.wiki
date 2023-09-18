@@ -1173,3 +1173,158 @@
 ```
 
 # Message
+
+
+# Heart
+## 좋아요 생성
+* 좋아하는 작가의 ID를 body로 받아서 좋아요를 생성합니다.
+* Method: `POST`
+* URI: `/hearts`
+* Request Body
+  ```json
+  {
+      "photographerId" : 23
+  }
+  ```
+* Success Response
+  * HTTP Status Code: `201 Created`
+  ```json
+  {
+      "heartId": 4,
+      "memberName": "yeji",
+      "photographerName": "강지석",
+      "message": "좋아요를 눌렀습니다."
+  }
+  ```
+
+## 좋아요 취소
+* 좋아요를 눌렀던 작가의 ID를 body로 받아서 좋아요를 취소합니다.
+* Method: `DELETE`
+* URI: `/hearts`
+* Request Body
+  ```json
+  {
+      "photographerId" : 23
+  }
+  ```
+* Success Response
+  * HTTP Status Code: `200 OK`
+  ```json
+  {
+      "memberName": "yeji",
+      "photographerName": "강지석",
+      "message": "좋아요를 취소했습니다."
+  }
+  ```
+
+## 좋아요 모아보기
+* 좋아하는 작가의 ID를 body로 받아서 좋아요를 생성합니다.
+* Method: `GET`
+* URI: `/hearts`
+* Request Body
+  ```json
+  ```
+* Success Response
+  * HTTP Status Code: `200 OK`
+  ```json
+  [
+      {
+          "photographerId": 21,
+          "nickname": "한나라",
+          "lowestPay": 120000,
+          "image": "https://images.unsplash.com/photo-1536010305525-f7aa0834e2c7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTEyfHwlRUQlOTUlOUMlRUElQjUlQUQlMjAlRUMlOTclQUMlRUMlODQlQjF8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60",
+          "areas": [],
+          "specialList": {
+              "keywords": [
+                  "FRIEND"
+              ]
+          },
+          "tags": {
+              "tag1": "아련",
+              "tag2": "낭만",
+              "tag3": "몽환적"
+          }
+      },
+      {
+          "photographerId": 22,
+          "nickname": "유진아",
+          "lowestPay": 100000,
+          "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODR8fCVFQyVBMSVCOCVFQyU5NyU4NSVFQyU4QSVBNCVFQiU4MyU4NXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60",
+          "areas": [
+              {
+                  "areaId": 5,
+                  "metropolitan": "서울",
+                  "city": "신림/서울대/사당/동작"
+              },
+              {
+                  "areaId": 9,
+                  "metropolitan": "서울",
+                  "city": "신촌/홍대/합정/연남"
+              },
+              {
+                  "areaId": 12,
+                  "metropolitan": "서울",
+                  "city": "종로/대학로/동묘"
+              },
+              {
+                  "areaId": 13,
+                  "metropolitan": "서울",
+                  "city": "성신여대/성북/월곡"
+              },
+              {
+                  "areaId": 14,
+                  "metropolitan": "서울",
+                  "city": "이태원/용산/서울역"
+              },
+              {
+                  "areaId": 18,
+                  "metropolitan": "서울",
+                  "city": "회기/고려대/청량리/신설동"
+              },
+              {
+                  "areaId": 20,
+                  "metropolitan": "서울",
+                  "city": "왕십리/성수/금호"
+              },
+              {
+                  "areaId": 22,
+                  "metropolitan": "서울",
+                  "city": "상봉/중랑/면목"
+              },
+              {
+                  "areaId": 23,
+                  "metropolitan": "서울",
+                  "city": "태릉/노원/도봉/창동"
+              }
+          ],
+          "specialList": {
+              "keywords": [
+                  "FRIEND",
+                  "GRADUATION"
+              ]
+          },
+          "tags": {
+              "tag1": "우정",
+              "tag2": "청춘",
+              "tag3": "행복"
+          }
+      },
+      {
+          "photographerId": 23,
+          "nickname": "강지석",
+          "lowestPay": 200000,
+          "image": "https://images.unsplash.com/photo-1603367563698-67012943fd67?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Njh8fCVFQSVCMCU4MCVFQyVBMSVCMSVFQyU4MiVBQyVFQyVBNyU4NHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60",
+          "areas": [],
+          "specialList": {
+              "keywords": [
+                  "FAMILY"
+              ]
+          },
+          "tags": {
+              "tag1": "가족",
+              "tag2": "사랑",
+              "tag3": "행복"
+          }
+      }
+  ]
+  ```
