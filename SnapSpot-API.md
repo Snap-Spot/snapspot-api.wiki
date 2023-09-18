@@ -1157,7 +1157,89 @@
   ]
   ```
 
-***
+## 사진 작가의 리뷰 조회
+* 사진 작가별 리뷰를 조회합니다.
+* Method: `GET`
+* URI: `/reviews/photographer/{photographerId}`
+
+* Request Body
+  ```json
+  ```
+
+* Success Response
+* HTTP Status Code: `200 OK`
+  ```json
+  {
+      "photographer": {
+          "member": {
+              "email": "abdfdssew@gmail.com",
+              "nickname": "sunnasdfy",
+              "profile": null,
+              "role": "ROLE_PHOTOGRAPHER"
+          },
+          "photographerId": 1,
+          "lowestPay": null,
+          "paymentImage": null,
+          "bio": null,
+          "images": {
+              "image1": null,
+              "image2": null,
+              "image3": null,
+              "image4": null,
+              "image5": null,
+              "image6": null,
+              "image7": null,
+              "image8": null,
+              "image9": null,
+              "image10": null
+          },
+          "areas": [],
+          "unableSchedules": {
+              "unableDates": []
+          },
+          "sns": {
+              "homepage": null,
+              "instagram": null,
+              "kakaoChannel": null,
+              "twitter": null,
+              "naverBlog": null
+          },
+          "specialList": {
+              "keywords": [
+                  "FAMILY"
+              ]
+          },
+          "tags": {
+              "tag1": null,
+              "tag2": null,
+              "tag3": null
+          }
+      },
+      "totalReview": 1,
+      "averageScore": 5.0,
+      "reviews": [
+          {
+              "reviewId": 1,
+              "plan": {
+                  "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
+                  "customer": 7,
+                  "photographer": 1,
+                  "planDate": "2023-09-15T12:30:00",
+                  "category": "COUPLE",
+                  "people": 2,
+                  "wishPlace": "한강공원",
+                  "price": null,
+                  "request": "잘 부탁드립니다!",
+                  "status": "DELIVERY"
+              },
+              "score": 5,
+              "image": "https://github.com/sunnyineverywhere",
+              "comment": "https://github.com/sunnyineverywhere"
+          }
+      ]
+  }
+  ```
+
 
 ## 일반 계정의 리뷰 조회
 * 사용자가 작성한 리뷰를 전체조회합니다.
