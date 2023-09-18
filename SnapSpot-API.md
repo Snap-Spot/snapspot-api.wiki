@@ -1007,8 +1007,8 @@
   Headers: Authorization
 
 * Success Response
-  * HTTP Status Code: `200 OK`
-  ```json
+* HTTP Status Code: `200 OK`
+```json
   [
     {
         "reviewId": 1,
@@ -1029,6 +1029,6 @@
         "comment": "https://github.com/sunnyineverywhere"
     }
   ]
-  ```
+```
 
 # Message
