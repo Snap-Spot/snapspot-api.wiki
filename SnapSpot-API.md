@@ -973,22 +973,62 @@
 ***
 
 # Review
-
-<!--
 ## 
-*
-* Method: ``
-* URI: `/reviews`
-* Request Body <br>
+ Method: `POST`
+
+ URI: `/reviews`
+ Request Body <br>
   Headers: Authorization
   ```json
   ```
-* Success Response
+  Body:
+  ```json
+  {
+    "planId":"18ad30a9-3fec-4013-b192-cf7252a42d26",
+    "score":5,
+    "comment":"완전좋았어요",
+    "image":"https://github.com/sunnyineverywhere"
+  }
+  ```
+ Success Response
   * HTTP Status Code: ``
   ```json
+
   ```
--->
 
 ***
+
+## 일반 계정의 리뷰 조회
+* 사용자가 작성한 리뷰를 전체조회합니다.
+* Method: `GET`
+* URI: `/reviews/member`
+
+* Request Body <br>
+  Headers: Authorization
+
+* Success Response
+  * HTTP Status Code: `200 OK`
+  ```json
+[
+    {
+        "reviewId": 1,
+        "plan": {
+            "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "DELIVERY"
+        },
+        "score": 5,
+        "image": "https://github.com/sunnyineverywhere",
+        "comment": "https://github.com/sunnyineverywhere"
+    }
+]
+  ```
 
 # Message
