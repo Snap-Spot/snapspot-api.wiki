@@ -359,39 +359,11 @@
   ```json
   [
       {
-          "member": {
-              "email": "abdfdssew@gmail.com",
-              "nickname": "sunnasdfy",
-              "profile": null,
-              "role": "ROLE_PHOTOGRAPHER"
-          },
           "photographerId": 1,
+          "nickname": "sunnasdfy",          
           "lowestPay": null,
-          "paymentImage": null,
-          "bio": null,
-          "images": {
-              "image1": null,
-              "image2": null,
-              "image3": null,
-              "image4": null,
-              "image5": null,
-              "image6": null,
-              "image7": null,
-              "image8": null,
-              "image9": null,
-              "image10": null
-          },
+          "image": null,
           "areas": [],
-          "unableSchedules": {
-              "unableDates": []
-          },
-          "sns": {
-              "homepage": null,
-              "instagram": null,
-              "kakaoChannel": null,
-              "twitter": null,
-              "naverBlog": null
-          },
           "specialList": {
               "keywords": [
                   "FAMILY"
@@ -404,39 +376,11 @@
           }
       },
       {
-          "member": {
-              "email": "abdfwrsertdydssew@gmail.com",
-              "nickname": "sunnasrtdfgdfy",
-              "profile": null,
-              "role": "ROLE_PHOTOGRAPHER"
-          },
           "photographerId": 2,
+          "nickname": "sunnasrtdfgdfy",
           "lowestPay": null,
-          "paymentImage": null,
-          "bio": null,
-          "images": {
-              "image1": null,
-              "image2": null,
-              "image3": null,
-              "image4": null,
-              "image5": null,
-              "image6": null,
-              "image7": null,
-              "image8": null,
-              "image9": null,
-              "image10": null
-          },
+          "image": null,
           "areas": [],
-          "unableSchedules": {
-              "unableDates": []
-          },
-          "sns": {
-              "homepage": null,
-              "instagram": null,
-              "kakaoChannel": null,
-              "twitter": null,
-              "naverBlog": null
-          },
           "specialList": {
               "keywords": [
                   "FAMILY"
