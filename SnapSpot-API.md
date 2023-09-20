@@ -118,6 +118,31 @@
   }
   ```
 
+## 고객 계정 정보 수정
+* 고객 계정 정보(닉네임, 이메일, 프로필 사진)를 수정합니다.
+* Method: `PUT`
+* URI: `/members/setting`
+* Request Body <br>
+  Headers: Authorization
+  ```json
+  {
+      "nickname" : "예지",
+      "profileImage" : "http://profile.com/profile123",
+      "email" : "yeji111111@email.com",
+      "password" : "yeji"
+  }
+  ```
+* Success Response
+  * HTTP Status Code: `200 OK`
+  ```json
+  {
+      "email": "yeji111111@email.com",
+      "nickname": "예지",
+      "profile" : "http://profile.com/profile123",
+      "role": "ROLE_MEMBER"
+  }
+  ```
+
 ***
 
 # Photographer
@@ -178,7 +203,32 @@
   }
   ```
 
-## 사진 작가 프로필 수정
+## 사진 작가 계정 정보 수정
+* 사진 작가 계정 정보(닉네임, 이메일, 프로필 사진)를 수정합니다.
+* Method: `PUT`
+* URI: `/photographers/setting`
+* Request Body <br>
+  Headers: Authorization
+  ```json
+  {
+      "nickname" : "사진작가예지",
+      "profileImage" : "http://ewha.com/ewha",
+      "email" : "photographerkim@email.com",
+      "password" : "kimyeji"
+  }
+  ```
+* Success Response
+  * HTTP Status Code: `200 OK`
+  ```json
+  {
+      "email": "hotographerkim@email.com",
+      "nickname": "사진작가예지",
+      "profile" : "http://ewha.com/ewha",
+      "role": "ROLE_PHOTOGRAPHER"
+  }
+  ```
+
+## 사진 작가 프로필 수정 (작가 페이지 커스텀)
 * 사진 작가 프로필 정보를 수정합니다.
 * Method: `PUT`
 * URI: `/photographers/me`
