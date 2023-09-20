@@ -963,6 +963,7 @@
   {
       "photographerId" : 19,
       "planDate" : "2022-11-01T14:00:00",
+      "time" : "12:30",
       "category" : "FRIEND",
       "people" : 4,
       "wishPlace" : "이화여자대학교",
@@ -979,6 +980,7 @@
       "planDate": "2022-11-01T14:00:00",
       "category": "FRIEND",
       "people": 4,
+      "time" : "12:30",
       "wishPlace": "이화여자대학교",
       "price": null,
       "request": "잘 부탁드립니다!",
@@ -1035,6 +1037,7 @@
       "category": "COUPLE",
       "people": 2,
       "wishPlace": "한강공원",
+      "time" : "12:30",
       "request": "잘 부탁드립니다!",
       "price": 120000,
       "placeName": "여의도 한강공원",
@@ -1094,7 +1097,7 @@
 ## 스냅 사진 파일 전달
 * 사진 작가가 고객에게 스냅 사진 파일을 전달합니다.
 * Method: `PUT`
-* URI: `/plans/complete`
+* URI: `/plans/delivery`
 * Request Body <br>
   Headers: Authorization
   ![img.png](img.png)
