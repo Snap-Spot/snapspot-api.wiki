@@ -25,7 +25,10 @@ role에 다른 문자를 기입하면 400 Bad Request 에러가 발생할 수 �
 |email|string|사용자의 email. 하나만 존재할 수 있음|
 |nickname|string|사용자의 활동 이름. 여러 개 존재 가능|
 
+<br/>
+
 **예시 요청/응답**
+<br/>
 Request
 ```json
 {
