@@ -8,7 +8,7 @@
 
 <br />
 
-## 일반 회원가입 **GET**  /auth/signup  
+## 일반 회원가입 **POST**  /auth/signup  
 **Request Parameters**
 role에 다른 문자를 기입하면 400 Bad Request 에러가 발생할 수 있습니다.
 | Field | Type | Description |
