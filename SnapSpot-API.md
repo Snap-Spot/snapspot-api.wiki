@@ -1173,9 +1173,6 @@
 * Request Body <br>
   Headers: Authorization
   ```json
-  ```
-  Body:
-  ```json
   {
       "planId" : "f2ce844d-1b18-480f-ac78-548818e5c417",
       "score" : 5,
@@ -1184,7 +1181,7 @@
       "image" : "tourlover.jpg"
   }
   ```
- Success Response
+* Success Response
   * HTTP Status Code: `201 Created`
   ```json
   {
@@ -1203,7 +1200,7 @@
   ```json
   ```
 * Success Response
-* HTTP Status Code: `200 OK`
+  * HTTP Status Code: `200 OK`
   ```json
   {
       "photographer": {
@@ -1361,7 +1358,7 @@
   ```json
   ```
 * Success Response
-* HTTP Status Code: `200 OK`
+  * HTTP Status Code: `200 OK`
   ```json
   [
       {
