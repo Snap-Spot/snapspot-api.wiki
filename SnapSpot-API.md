@@ -1270,44 +1270,6 @@
       "averageScore": 4.5,
       "reviews": [
           {
-              "reviewId": 5,
-              "plan": {
-                  "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
-                  "customer": 21,
-                  "photographer": 19,
-                  "planDate": "2022-11-01T14:00:00",
-                  "category": "FRIEND",
-                  "people": 4,
-                  "wishPlace": "이화여자대학교",
-                  "price": null,
-                  "request": "잘 부탁드립니다!",
-                  "status": "DELIVERY"
-              },
-              "score": 4,
-              "image": "",
-              "title": "",
-              "comment": ""
-          },
-          {
-              "reviewId": 6,
-              "plan": {
-                  "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
-                  "customer": 21,
-                  "photographer": 19,
-                  "planDate": "2022-11-01T14:00:00",
-                  "category": "FRIEND",
-                  "people": 4,
-                  "wishPlace": "이화여자대학교",
-                  "price": null,
-                  "request": "잘 부탁드립니다!",
-                  "status": "DELIVERY"
-              },
-              "score": 4,
-              "image": "",
-              "title": "",
-              "comment": ""
-          },
-          {
               "reviewId": 7,
               "plan": {
                   "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
@@ -1344,6 +1306,44 @@
               "image": "tourlover.jpg",
               "title": "인생사진 찍었어요!",
               "comment": "작가님 덕분에 친구들과 좋은 추억 만들었어요~ 예쁘게 찍어주셔서 감사합니다!"
+          },  
+          {
+              "reviewId": 6,
+              "plan": {
+                  "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+                  "customer": 21,
+                  "photographer": 19,
+                  "planDate": "2022-11-01T14:00:00",
+                  "category": "FRIEND",
+                  "people": 4,
+                  "wishPlace": "이화여자대학교",
+                  "price": null,
+                  "request": "잘 부탁드립니다!",
+                  "status": "DELIVERY"
+              },
+              "score": 4,
+              "image": "",
+              "title": "",
+              "comment": ""
+          },
+          {
+              "reviewId": 5,
+              "plan": {
+                  "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+                  "customer": 21,
+                  "photographer": 19,
+                  "planDate": "2022-11-01T14:00:00",
+                  "category": "FRIEND",
+                  "people": 4,
+                  "wishPlace": "이화여자대학교",
+                  "price": null,
+                  "request": "잘 부탁드립니다!",
+                  "status": "DELIVERY"
+              },
+              "score": 3,
+              "image": "",
+              "title": "",
+              "comment": ""
           }
       ]
   }
@@ -1361,44 +1361,6 @@
   * HTTP Status Code: `200 OK`
   ```json
   [
-      {
-          "reviewId": 5,
-          "plan": {
-              "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
-              "customer": 21,
-              "photographer": 19,
-              "planDate": "2022-11-01T14:00:00",
-              "category": "FRIEND",
-              "people": 4,
-              "wishPlace": "이화여자대학교",
-              "price": null,
-              "request": "잘 부탁드립니다!",
-              "status": "DELIVERY"
-          },
-          "score": 4,
-          "image": "",
-          "title": "",
-          "comment": ""
-      },
-      {
-          "reviewId": 6,
-          "plan": {
-              "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
-              "customer": 21,
-              "photographer": 19,
-              "planDate": "2022-11-01T14:00:00",
-              "category": "FRIEND",
-              "people": 4,
-              "wishPlace": "이화여자대학교",
-              "price": null,
-              "request": "잘 부탁드립니다!",
-              "status": "DELIVERY"
-          },
-          "score": 4,
-          "image": "",
-          "title": "",
-          "comment": ""
-      },
       {
           "reviewId": 7,
           "plan": {
@@ -1436,7 +1398,45 @@
           "image": "tourlover.jpg",
           "title": "인생사진 찍었어요!",
           "comment": "작가님 덕분에 친구들과 좋은 추억 만들었어요~ 예쁘게 찍어주셔서 감사합니다!"
-      }
+      },
+      {
+          "reviewId": 6,
+          "plan": {
+              "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+              "customer": 21,
+              "photographer": 19,
+              "planDate": "2022-11-01T14:00:00",
+              "category": "FRIEND",
+              "people": 4,
+              "wishPlace": "이화여자대학교",
+              "price": null,
+              "request": "잘 부탁드립니다!",
+              "status": "DELIVERY"
+          },
+          "score": 4,
+          "image": "",
+          "title": "",
+          "comment": ""
+      },
+      {
+          "reviewId": 5,
+          "plan": {
+              "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+              "customer": 21,
+              "photographer": 19,
+              "planDate": "2022-11-01T14:00:00",
+              "category": "FRIEND",
+              "people": 4,
+              "wishPlace": "이화여자대학교",
+              "price": null,
+              "request": "잘 부탁드립니다!",
+              "status": "DELIVERY"
+          },
+          "score": 3,
+          "image": "",
+          "title": "",
+          "comment": ""
+      }  
   ]
   ```
 
