@@ -1595,3 +1595,74 @@
       }
   ]
   ```
+
+# Snap Photo
+## 베스트 스냅사진 등록
+* 고객이 베스트 스냅사진을 등록합니다.
+* Method: `POST`
+* URI: `/photos`
+* Request Body <br>
+  Headers: Authorization
+  ```json
+  {
+      "imageUrl" : "http://image.co.kr",
+      "photoDate" : "2023-09-10T20:32:00",
+      "location" : "서울시 마포구 우리집",
+      "photographerId" : 25,
+      "tag1" : "tag1",
+      "tag2" : "tag2",
+      "tag3" : "tag3"
+  }
+  ```
+* Success Response
+  * HTTP Status Code: `201 Created`
+  ```json
+  {
+      "snapPhotoId": 1,
+      "imageUrl": "http://image.co.kr",
+      "photoDate": "2023-09-10T20:32:00",
+      "location": "서울시 마포구 우리집",
+      "photographerId": 25,
+      "photographerName": "사진작가예지",
+      "tag1": "tag1",
+      "tag2": "tag2",
+      "tag3": "tag3"
+  }
+  ```
+
+## 베스트 스냅사진 모아보기
+* 고객이 등록한 베스트 스냅사진들을 조회합니다.
+* Method: `GET`
+* URI: `/photos`
+* Request Body<br>
+  Headers: Authorization
+  ```json
+  ```
+* Success Response
+  * HTTP Status Code: `200 OK`
+  ```json
+  [
+      {
+          "snapPhotoId": 1,
+          "imageUrl": "http://image.co.kr",
+          "photoDate": "2023-09-10T20:32:00",
+          "location": "서울시 마포구 우리집",
+          "photographerId": 25,
+          "photographerName": "사진작가예지",
+          "tag1": "tag1",
+          "tag2": "tag2",
+          "tag3": "tag3"
+      },
+      {
+          "snapPhotoId": 2,
+          "imageUrl": "http://image.com",
+          "photoDate": "2023-09-21T00:16:00",
+          "location": "서울시 마포구 중동동",
+          "photographerId": 25,
+          "photographerName": "사진작가예지",
+          "tag1": "태그1",
+          "tag2": "태그2",
+          "tag3": "태그그3"
+      }
+  ] 
+  ```
