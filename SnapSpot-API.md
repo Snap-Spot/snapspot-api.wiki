@@ -1177,37 +1177,23 @@
   Body:
   ```json
   {
-    "planId":"18ad30a9-3fec-4013-b192-cf7252a42d26",
-    "score":5,
-    "comment":"완전좋았어요",
-    "image":"https://github.com/sunnyineverywhere"
+      "planId" : "f2ce844d-1b18-480f-ac78-548818e5c417",
+      "score" : 5,
+      "title" : "인생사진 찍었어요!",
+      "comment" : "작가님 덕분에 친구들과 좋은 추억 만들었어요~ 예쁘게 찍어주셔서 감사합니다!",
+      "image" : "tourlover.jpg"
   }
   ```
  Success Response
   * HTTP Status Code: `201 Created`
   ```json
-  [
-      {
-          "reviewId": 1,
-          "plan": {
-              "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
-              "customer": 7,
-              "photographer": 1,
-              "planDate": "2023-09-15T12:30:00",
-              "category": "COUPLE",
-              "people": 2,
-              "wishPlace": "한강공원",
-              "price": null,
-              "request": "잘 부탁드립니다!",
-              "status": "DELIVERY"
-          },
-          "score": 5,
-          "image": "https://github.com/sunnyineverywhere",
-          "comment": "https://github.com/sunnyineverywhere"
-      }
-  ]
+  {
+      "status": 201,
+      "code": "CREATED",
+      "message": "리뷰가 등록되었습니다.",
+      "details": null
+  }
   ```
-
 
 ## 사진 작가의 리뷰 조회
 * 사진 작가별 리뷰를 조회합니다.
@@ -1222,76 +1208,151 @@
   {
       "photographer": {
           "member": {
-              "email": "abdfdssew@gmail.com",
-              "nickname": "sunnasdfy",
-              "profile": null,
+              "email": "happysnap@gmail.com",
+              "nickname": "행복스냅",
+              "profile": "https://test.profile.com",
               "role": "ROLE_PHOTOGRAPHER"
           },
-          "photographerId": 1,
-          "lowestPay": null,
-          "paymentImage": null,
-          "bio": null,
+          "photographerId": 19,
+          "lowestPay": 100000,
+          "paymentImage": "https://test.payment.com",
+          "bio": "자연스러운 모습을 담아드려요",
           "images": {
-              "image1": null,
-              "image2": null,
-              "image3": null,
-              "image4": null,
-              "image5": null,
+              "image1": "https://test.image1.com",
+              "image2": "https://test.image2.com",
+              "image3": "https://test.image3.com",
+              "image4": "https://test.image4.com",
+              "image5": "https://test.image5.com",
               "image6": null,
               "image7": null,
               "image8": null,
               "image9": null,
               "image10": null
           },
-          "areas": [],
+          "areas": [
+              {
+                  "areaId": 1,
+                  "metropolitan": "서울",
+                  "city": "강남/역삼/삼성/논현"
+              },
+              {
+                  "areaId": 2,
+                  "metropolitan": "서울",
+                  "city": "서초/신사/방배"
+              },
+              {
+                  "areaId": 3,
+                  "metropolitan": "서울",
+                  "city": "잠실/신천"
+             }
+          ],
           "unableSchedules": {
-              "unableDates": []
+              "unableDates": [
+                  "2023-11-11T00:00:00"
+              ]
           },
           "sns": {
-              "homepage": null,
-              "instagram": null,
-              "kakaoChannel": null,
-              "twitter": null,
-              "naverBlog": null
+              "homepage": "https://happysnap.com",
+              "instagram": "happysnap_",
+              "kakaoChannel": "https://pf.kakao.com/_happySNAP",
+              "twitter": "happysnap_",
+              "naverBlog": "https://blog.naver.com"
           },
           "specialList": {
               "keywords": [
-                  "FAMILY"
+                  "FRIEND"
               ]
           },
           "tags": {
-              "tag1": null,
-              "tag2": null,
-              "tag3": null
+              "tag1": "친구",
+              "tag2": "추억",
+              "tag3": "몽환적"
           }
       },
-      "totalReview": 1,
-      "averageScore": 5.0,
+      "totalReview": 4,
+      "averageScore": 4.5,
       "reviews": [
           {
-              "reviewId": 1,
+              "reviewId": 5,
               "plan": {
-                  "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
-                  "customer": 7,
-                  "photographer": 1,
-                  "planDate": "2023-09-15T12:30:00",
-                  "category": "COUPLE",
-                  "people": 2,
-                  "wishPlace": "한강공원",
+                  "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+                  "customer": 21,
+                  "photographer": 19,
+                  "planDate": "2022-11-01T14:00:00",
+                  "category": "FRIEND",
+                  "people": 4,
+                  "wishPlace": "이화여자대학교",
+                  "price": null,
+                  "request": "잘 부탁드립니다!",
+                  "status": "DELIVERY"
+              },
+              "score": 4,
+              "image": "",
+              "title": "",
+              "comment": ""
+          },
+          {
+              "reviewId": 6,
+              "plan": {
+                  "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+                  "customer": 21,
+                  "photographer": 19,
+                  "planDate": "2022-11-01T14:00:00",
+                  "category": "FRIEND",
+                  "people": 4,
+                  "wishPlace": "이화여자대학교",
+                  "price": null,
+                  "request": "잘 부탁드립니다!",
+                  "status": "DELIVERY"
+              },
+              "score": 4,
+              "image": "",
+              "title": "",
+              "comment": ""
+          },
+          {
+              "reviewId": 7,
+              "plan": {
+                  "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+                  "customer": 21,
+                  "photographer": 19,
+                  "planDate": "2022-11-01T14:00:00",
+                  "category": "FRIEND",
+                  "people": 4,
+                  "wishPlace": "이화여자대학교",
                   "price": null,
                   "request": "잘 부탁드립니다!",
                   "status": "DELIVERY"
               },
               "score": 5,
-              "image": "https://github.com/sunnyineverywhere",
-              "comment": "https://github.com/sunnyineverywhere"
+              "image": "snap.jpg",
+              "title": "멋진 사진 감사해요",
+              "comment": "사진 너무 예쁘네요~ 감사합니다"
+          },
+          {
+              "reviewId": 8,
+              "plan": {
+                  "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+                  "customer": 21,
+                  "photographer": 19,
+                  "planDate": "2022-11-01T14:00:00",
+                  "category": "FRIEND",
+                  "people": 4,
+                  "wishPlace": "이화여자대학교",
+                  "price": null,
+                  "request": "잘 부탁드립니다!",
+                  "status": "DELIVERY"
+              },
+              "score": 5,
+              "image": "tourlover.jpg",
+              "title": "인생사진 찍었어요!",
+              "comment": "작가님 덕분에 친구들과 좋은 추억 만들었어요~ 예쁘게 찍어주셔서 감사합니다!"
           }
       ]
   }
   ```
 
-
-## 일반 계정의 리뷰 조회
+## 일반 고객의 리뷰 조회
 * 사용자가 작성한 리뷰를 전체조회합니다.
 * Method: `GET`
 * URI: `/reviews/member`
@@ -1301,31 +1362,88 @@
   ```
 * Success Response
 * HTTP Status Code: `200 OK`
-```json
+  ```json
   [
-    {
-        "reviewId": 1,
-        "plan": {
-            "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
-            "customer": 7,
-            "photographer": 1,
-            "planDate": "2023-09-15T12:30:00",
-            "category": "COUPLE",
-            "people": 2,
-            "wishPlace": "한강공원",
-            "price": null,
-            "request": "잘 부탁드립니다!",
-            "status": "DELIVERY"
-        },
-        "score": 5,
-        "image": "https://github.com/sunnyineverywhere",
-        "comment": "https://github.com/sunnyineverywhere"
-    }
+      {
+          "reviewId": 5,
+          "plan": {
+              "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+              "customer": 21,
+              "photographer": 19,
+              "planDate": "2022-11-01T14:00:00",
+              "category": "FRIEND",
+              "people": 4,
+              "wishPlace": "이화여자대학교",
+              "price": null,
+              "request": "잘 부탁드립니다!",
+              "status": "DELIVERY"
+          },
+          "score": 4,
+          "image": "",
+          "title": "",
+          "comment": ""
+      },
+      {
+          "reviewId": 6,
+          "plan": {
+              "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+              "customer": 21,
+              "photographer": 19,
+              "planDate": "2022-11-01T14:00:00",
+              "category": "FRIEND",
+              "people": 4,
+              "wishPlace": "이화여자대학교",
+              "price": null,
+              "request": "잘 부탁드립니다!",
+              "status": "DELIVERY"
+          },
+          "score": 4,
+          "image": "",
+          "title": "",
+          "comment": ""
+      },
+      {
+          "reviewId": 7,
+          "plan": {
+              "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+              "customer": 21,
+              "photographer": 19,
+              "planDate": "2022-11-01T14:00:00",
+              "category": "FRIEND",
+              "people": 4,
+              "wishPlace": "이화여자대학교",
+              "price": null,
+              "request": "잘 부탁드립니다!",
+              "status": "DELIVERY"
+          },
+          "score": 5,
+          "image": "snap.jpg",
+          "title": "멋진 사진 감사해요",
+          "comment": "사진 너무 예쁘네요~ 감사합니다"
+      },
+      {
+          "reviewId": 8,
+          "plan": {
+              "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
+              "customer": 21,
+              "photographer": 19,
+              "planDate": "2022-11-01T14:00:00",
+              "category": "FRIEND",
+              "people": 4,
+              "wishPlace": "이화여자대학교",
+              "price": null,
+              "request": "잘 부탁드립니다!",
+              "status": "DELIVERY"
+          },
+          "score": 5,
+          "image": "tourlover.jpg",
+          "title": "인생사진 찍었어요!",
+          "comment": "작가님 덕분에 친구들과 좋은 추억 만들었어요~ 예쁘게 찍어주셔서 감사합니다!"
+      }
   ]
-```
+  ```
 
 # Message
-
 
 # Heart
 ## 좋아요 생성
