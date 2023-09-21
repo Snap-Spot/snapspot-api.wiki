@@ -1,7 +1,7 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**POST**  /auth/signup| [일반 회원가입](일반-회원가입-post--authsignup) |
+|**POST**  /auth/signup| [일반 회원가입](#일반-회원가입-post--authsignup) |
 |**POST**  /auth/signin|일반 로그인|
 |**POST**  /auth/kakao/signup|카카오 회원가입|
 |**POST**  /auth/kakao/signin|카카오 로그인
