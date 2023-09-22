@@ -395,6 +395,7 @@
 ## 사진 작가 목록 조회
 * 지역, 전문분야, 가능일자를 조건으로 사진 작가 목록을 조회합니다.
 * 기본, 가격 낮은 순, 별점 높은 순, 리뷰 많은 순 정렬을 사용할 수 있습니다.
+* 한 페이지에 15개 반환됩니다.
 * Method: `GET`
 * URI: `/photographers`
 * Query Parameter (선택)
@@ -1635,8 +1636,11 @@
 
 ## 베스트 스냅사진 모아보기
 * 고객이 등록한 베스트 스냅사진들을 조회합니다.
+* 한 페이지에 6개 반환됩니다.
 * Method: `GET`
 * URI: `/photos`
+* Query Parameter (선택)
+  * page (페이지, 숫자 | 첫번째 페이지=0, 두번째 페이지=1, ...) - 선택 안 할 시 첫번째 페이지
 * Request Body<br>
   Headers: Authorization
   ```json
