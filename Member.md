@@ -1,8 +1,8 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**GET**   /members/me| [고객 계정 정보 조회](#고객-계정-정보-조회-GET-membersme) |
-|**PUT**   /members/setting| [고객 계정 정보 수정](#고객-계정-정보-수정-PUT-memberssetting)|
+|**GET**   /members/me| [고객 계정 정보 조회](#고객-계정-정보-조회-GET--membersme) |
+|**PUT**   /members/setting| [고객 계정 정보 수정](#고객-계정-정보-수정-PUT--memberssetting)|
 
 <br />
 
