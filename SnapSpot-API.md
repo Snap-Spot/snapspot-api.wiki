@@ -394,12 +394,14 @@
 
 ## 사진 작가 목록 조회
 * 지역, 전문분야, 가능일자를 조건으로 사진 작가 목록을 조회합니다.
+* 기본, 가격 낮은 순, 별점 높은 순, 리뷰 많은 순 정렬을 사용할 수 있습니다.
 * Method: `GET`
 * URI: `/photographers`
 * Query Parameter (선택)
   * areaId (지역 id, 숫자)
   * special (전문분야, 문자)
   * ableDate (가능일자, yyyy-MM-ddTHH:mm:ss)
+  * sort (정렬, PAY / SCORE / REVIEW) - 선택 안 할 시 기본 정렬
 * Request Body
   ```json
   ```
