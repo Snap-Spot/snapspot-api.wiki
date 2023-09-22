@@ -402,6 +402,7 @@
   * special (전문분야, 문자)
   * ableDate (가능일자, yyyy-MM-ddTHH:mm:ss)
   * sort (정렬, PAY / SCORE / REVIEW) - 선택 안 할 시 기본 정렬
+  * page (페이지, 숫자 | 첫번째 페이지=0, 두번째 페이지=1, ...) - 선택 안 할 시 첫번째 페이지
 * Request Body
   ```json
   ```
