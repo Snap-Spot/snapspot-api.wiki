@@ -1,29 +1,63 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**POST**  /auth/signup| [일반 회원가입](#일반-회원가입-post--authsignup) |
-|**POST**  /auth/signin|일반 로그인|
-|**POST**  /auth/kakao/signup|카카오 회원가입|
-|**POST**  /auth/kakao/signin|카카오 로그인
+|**GET**   /members/me| [고객 계정 정보 조회](#고객-계정-정보-조회-GET-membersme) |
+|**PUT**   /members/setting| [고객 계정 정보 수정](#고객-계정-정보-수정-PUT-memberssetting)|
 
 <br />
 
-## 일반 회원가입 **POST**  /auth/signup  
+## 고객 계정 정보 조회 **GET**  /members/me
 **Request Parameters**
-role에 다른 문자를 기입하면 400 Bad Request 에러가 발생할 수 있습니다.
-| Field | Type | Description |
-|:---|:---|:---|
-|role|string|`ROLE_PHOTOGRAPHER` 혹은 `ROLE_MEMBER`의 값을 가짐. 사용자의 역할을 나타냄|
-|email|string|사용자의 email. 하나만 존재할 수 있음|
-|nickname|string|사용자의 활동 이름. 여러 개 존재 가능|
-|password|string|{unique 조건 기입}, bcrypt로 암호화하여 저장됨|
+- Headers: Authorization
+<br>
 
 **Response Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
 |role|string|`ROLE_PHOTOGRAPHER` 혹은 `ROLE_MEMBER`의 값을 가짐. 사용자의 역할을 나타냄|
+|email|string|사용자의 email|
+|profile|string|사용자의 프로필 사진 url|
+|nickname|string|사용자의 활동 이름|
+
+
+<br/>
+
+**예시 요청/응답**
+<br/>
+Request
+```json
+
+```
+
+Response
+```json
+{
+    "email": "tourlover@gmail.com",
+    "nickname": "traveler",
+    "profile" : null,
+    "role": "ROLE_MEMBER"
+}
+```
+
+
+## 고객 계정 정보 수정 **PUT**  /members/setting
+**Request Parameters**
+- Headers: Authorization
+
+| Field | Type | Description |
+|:---|:---|:---|
 |email|string|사용자의 email. 하나만 존재할 수 있음|
 |nickname|string|사용자의 활동 이름. 여러 개 존재 가능|
+|profileImage|string|사용자의 프로필 사진 url|
+|password|string|사용자의 비밀번호와 일치하지 않으면 500 에러 발생|
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|role|string|`ROLE_PHOTOGRAPHER` 혹은 `ROLE_MEMBER`의 값을 가짐. 사용자의 역할을 나타냄|
+|email|string|사용자의 email|
+|profile|string|사용자의 프로필 사진 url|
+|nickname|string|사용자의 활동 이름|
 
 <br/>
 
@@ -32,18 +66,19 @@ role에 다른 문자를 기입하면 400 Bad Request 에러가 발생할 수 �
 Request
 ```json
 {
-    "role":"ROLE_MEMBER",
-    "nickname":"문서용 테스트",
-    "email":"document@gmail.com",
-    "password":"@document12345"
+    "email" : "yeji111111@email.com",
+    "nickname" : "예지",
+    "profileImage" : "http://profile.com/profile123",
+    "password" : "yeji"
 }
 ```
 
 Response
 ```json
 {
-    "nickname": "문서용 테스트",
-    "email": "document@gmail.com",
+    "email": "yeji111111@email.com",
+    "nickname": "예지",
+    "profile": "http://profile.com/profile123",
     "role": "ROLE_MEMBER"
 }
 ```
