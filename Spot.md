@@ -1,7 +1,7 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**GET**  /photos|[스팟 개별 조회](#스팟-개별-조회-GET--spots-spotId)|
+|**GET**  /photos|[스팟 개별 조회](#스팟-개별-조회-GET--spots--spotId)|
 
 <br />
 
