@@ -15,7 +15,7 @@
 |name|string|스팟 이름|
 |address|string|스팟 주소|
 |theme|string|스팟 테마|
-|images|스팟 이미지|
+|images||스팟 이미지 리스트|
 
 <br/>
 
