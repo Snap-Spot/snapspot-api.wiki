@@ -15,8 +15,6 @@
 **Response Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
-| Field | Type | Description |
-|:---|:---|:---|
 |member||`email`, `nickname`, `profile`, `role`로 구성|
 |email|string|사진작가의 이메일|
 |nickname|string|사진작가의 닉네임|
