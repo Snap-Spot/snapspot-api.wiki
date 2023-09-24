@@ -1,10 +1,9 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**POST**  /auth/signup| [일반 회원가입](#일반-회원가입-post--authsignup) |
-|**POST**  /auth/signin|일반 로그인|
-|**POST**  /auth/kakao/signup|카카오 회원가입|
-|**POST**  /auth/kakao/signin|카카오 로그인
+|**POST**  /hearts| [좋아요 생성](#좋아요-생성-POST--hearts) |
+|**DELETE**  /hearts|[좋아요 삭제](#좋아요-삭제-DELETE--hearts)|
+|**GET**  /hearts|[좋아요 모아보기](#좋아요-모아보기-GET--hearts)|
 
 <br />
 
@@ -53,7 +52,7 @@ Response
 
 | Field | Type | Description |
 |:---|:---|:---|
-|photographerId|Long|좋아하는 작가의 ID|
+|photographerId|Long|좋아요를 눌렀던 작가의 ID|
 
 
 **Response Parameters**
@@ -93,12 +92,17 @@ Response
 |:---|:---|:---|
 |photographerId|Long|사진작가 ID|
 |nickname|string|사진작가의 닉네임|
-|lowestPay|string|사진작가의 최저 가격|
+|lowestPay|Long|사진작가의 최저 가격|
 |image|String|사진 작가 썸네일|
-|image|String|사진 작가 썸네일|
-|image|String|사진 작가 썸네일|
-|image|String|사진 작가 썸네일|
-|image|String|사진 작가 썸네일|
+|areas||사진 작가 활동 지역 리스트 / `areaId`, `metropolitan`, `city`로 구성|
+|areaId|Long|지역 ID|
+|metropolitan|String|지역 대분류|
+|city|String|지역 소분류|
+|specialList||사진 작가 전문분야 리스트 / `keywords`로 구성|
+|keywords|ENUM|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tags||사진 작가 태그 리스트 / `tag1`, `tag2`, `tag3`로 구성|
+|totalReview|Integer|사진 작가의 후기 개수|
+|averageScore|Double|사진 작가의 후기 평균 별점|
 
 <br/>
 
