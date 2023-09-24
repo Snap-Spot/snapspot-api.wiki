@@ -2,7 +2,7 @@
 | URI | Description |
 |:---|:---:|
 |**POST**  /hearts| [좋아요 생성](#좋아요-생성-POST--hearts) |
-|**DELETE**  /hearts|[좋아요 삭제](#좋아요-삭제-DELETE--hearts)|
+|**DELETE**  /hearts|[좋아요 취소](#좋아요-취소-DELETE--hearts)|
 |**GET**  /hearts|[좋아요 모아보기](#좋아요-모아보기-GET--hearts)|
 
 <br />
