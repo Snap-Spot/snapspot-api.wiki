@@ -5,7 +5,7 @@
 |📌 **PUT**  /photographers/setting|[사진 작가 계정 정보 수정](#-사진-작가-계정-정보-수정-PUT--photographerssetting)|
 |📌 **PUT**  /photographers/me|[사진 작가 페이지 커스텀](#-사진-작가-페이지-커스텀-PUT--photographersme)|
 |📌 **GET**  /photographers/{photographerId}| [사진 작가 개별 조회](#-사진-작가-개별-조회-GET--photographersphotographerId) |
-|**GET**  /photographers| [사진 작가 목록 조회](#사진-작가-목록-조회-GET--photographersareaIdareaIdspecialspecialableDatedatesortsort) |
+|**GET**  /photographers?areaId={areaId}&special={special}&ableDate={date}&sort={sort}| [사진 작가 목록 조회](#사진-작가-목록-조회-GET--photographersareaIdareaIdspecialspecialableDatedatesortsort) |
 |**GET**  /photographers/search?keyword={keyword}| [사진 작가 검색](#사진-작가-검색-GET--photographerssearchkeywordkeyword) |
 |**GET**  /photographers/name| [사진 작가 이름 목록 조회](#사진-작가-이름-목록-조회-GET--photographersname) |
 <br />
