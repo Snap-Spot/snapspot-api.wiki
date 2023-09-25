@@ -1,14 +1,14 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**POST**  /hearts| [좋아요 생성](#좋아요-생성-POST--hearts) |
-|**DELETE**  /hearts|[좋아요 취소](#좋아요-취소-DELETE--hearts)|
-|**GET**  /hearts|[좋아요 모아보기](#좋아요-모아보기-GET--hearts)|
+|📌 **POST**  /hearts| [좋아요 생성](#-좋아요-생성-POST--hearts) |
+|📌 **DELETE**  /hearts|[좋아요 취소](#-좋아요-취소-DELETE--hearts)|
+|📌 **GET**  /hearts|[좋아요 모아보기](#-좋아요-모아보기-GET--hearts)|
 
 <br />
 
-## 좋아요 생성 **POST**  /hearts  
-**Request Parameters**
+## 📌 좋아요 생성 **POST**  /hearts  
+**📌 Request Parameters**
 - Headers: Authorization
 
 | Field | Type | Description |
@@ -28,7 +28,7 @@
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 {
     "photographerId" : 23
@@ -46,8 +46,8 @@ Response
 ```
 
 
-## 좋아요 취소 **DELETE**  /hearts  
-**Request Parameters**
+## 📌 좋아요 취소 **DELETE**  /hearts  
+**📌 Request Parameters**
 - Headers: Authorization
 
 | Field | Type | Description |
@@ -66,7 +66,7 @@ Response
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 {
     "photographerId" : 23
@@ -82,8 +82,8 @@ Response
 }
 ```
 
-## 좋아요 모아보기 **GET**  /hearts  
-**Request Parameters**
+## 📌 좋아요 모아보기 **GET**  /hearts  
+**📌 Request Parameters**
 - Headers: Authorization
 
 
@@ -108,7 +108,7 @@ Response
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 ```
 
