@@ -4,7 +4,7 @@
 |**POST**  /auth/signup| [일반 회원가입](#일반-회원가입-post--authsignup) |
 |**POST**  /auth/signin|[일반 로그인](#일반-로그인-post--authsignin)|
 |**POST**  /auth/kakao/signup|[카카오 회원가입](#카카오-회원가입-post--authkakaosignup)|
-|**POST**  /auth/kakao/signin|카카오 로그인|
+|**POST**  /auth/kakao/signin|[카카오 로그인](#카카오-로그인-post--authkakaosignin)|
 |**ERROR**  JWT EXPIRE|[JWT 기한 만료 시 전역에서 발생](#JWT가-만료될-시-발생하는-전역-응답)
 
 <br />
