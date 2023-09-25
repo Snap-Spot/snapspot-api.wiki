@@ -209,7 +209,7 @@ Response - 500 가입되지 않은 사용자일 때
 <br/>
 
 ## 리프레시 토큰으로 로그인 연장 **POST**  /auth/reissue
-refreshToken으로 새로운 accessToken을 발급합니다.
+refreshToken으로 새로운 accessToken을 발급합니다.  
 **Request Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
@@ -241,7 +241,7 @@ Response - 200 OK
 <br/>
 
 ## JWT가 만료될 시 발생하는 전역 응답
-accessToken과 refreshToken 모두 적용됩니다.
+accessToken과 refreshToken 모두 적용됩니다.  
 **Response Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
