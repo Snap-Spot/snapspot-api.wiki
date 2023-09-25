@@ -27,21 +27,21 @@
 |lowestPay|Long|사진작가의 최저 가격|
 |paymentImage|string|가격표 이미지|
 |bio|string|사진 작가 소개|
-|images||사진 작가 대표 이미지. 최대 10개 / `image1`~`image10`으로 구성|
-|areas||사진 작가 활동 지역 리스트 / `areaId`, `metropolitan`, `city`로 구성|
+|images||사진 작가 대표 이미지. 최대 10개<br>`image1`~`image10`으로 구성|
+|areas||사진 작가 활동 지역 리스트<br>`areaId`, `metropolitan`, `city`로 구성|
 |areaId|Long|지역 ID|
 |metropolitan|string|지역 대분류|
 |city|string|지역 소분류|
-|unableSchedules||불가 스케줄 리스트 / `unableDates`로 구성|
-|unableDates|LocalDateTime|불가 날짜. `yyyy-MM-ddThh:mm:ss`|
-|sns||sns 리스트 / `hompage`, `instagram`, `kakaoChannel`, `twitter`, `naverBlog`로 구성|
-|specialList||사진 작가 전문분야 리스트 / `keywords`로 구성|
-|keywords|ENUM|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
-|tags||사진 작가 태그 리스트 / `tag1`, `tag2`, `tag3`로 구성|
-|review||리뷰 관련 / `totalReview`, `averageScore`, `reviews`로 구성|
+|unableSchedules||불가 스케줄 리스트<br>`unableDates`로 구성|
+|unableDates|LocalDateTime|불가 날짜<br>`yyyy-MM-ddThh:mm:ss`|
+|sns||sns 리스트<br>`hompage`, `instagram`, `kakaoChannel`, `twitter`, `naverBlog`로 구성|
+|specialList||사진 작가 전문분야 리스트<br>`keywords`로 구성|
+|keywords|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tags||사진 작가 태그 리스트<br>`tag1`, `tag2`, `tag3`로 구성|
+|review||리뷰 관련<br>`totalReview`, `averageScore`, `reviews`로 구성|
 |totalReview|Integer|사진 작가의 리뷰 개수|
 |averageScore|Double|사진 작가의 리뷰 평균 별점|
-|reviews||리뷰 리스트 / `reviewId`, `plan`, `score`, `image`, `title`, `comment`로 구성|
+|reviews||리뷰 리스트<br>`reviewId`, `plan`, `score`, `image`, `title`, `comment`로 구성|
 |reviewId|Long|리뷰 ID|
 |plan||예약 관련|
 |score|Integer|별점|
@@ -201,17 +201,17 @@ Response
 |lowestPay|string|최저 가격|
 |bio|string|소개|
 |areaId|Long|작가의 활동 지역. 여러 개 입력 가능|
-|sns||sns / `hompage`, `instagram`, `kakaoChannel`, `twitter`, `naverBlog`로 구성|
+|sns||sns<br>`hompage`, `instagram`, `kakaoChannel`, `twitter`, `naverBlog`로 구성|
 |instagram|string|인스타그램 계정|
 |twitter|string|트위터 계정|
 |kakaoChannel|string|카카오톡 채널|
 |naverBlog|string|네이버 블로그 주소|
 |homepage|string|홈페이지 주소|
-|specialList|string|사진 작가 전문분야 리스트. 여러 개 입력 가능 / `COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
-|tag||태그 / `tag1`, `tag2`, `tag3`로 구성|
+|specialList|string|사진 작가 전문분야 리스트. 여러 개 입력 가능<br>`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tag||태그<br>`tag1`, `tag2`, `tag3`로 구성|
 |tag1|string|태그 1|
-|unableDates|LocalDateTime|불가 날짜 리스트. 여러 개 입력 가능 / `yyyy-MM-ddThh:mm:ss`|
-|image||사진 작가 대표 이미지. 최대 10개 / `image1`~`image10`으로 구성|
+|unableDates|LocalDateTime|불가 날짜 리스트. 여러 개 입력 가능<br>`yyyy-MM-ddThh:mm:ss`|
+|image||사진 작가 대표 이미지. 최대 10개<br>`image1`~`image10`으로 구성|
 |image1|string|이미지 1|
 
 **Response Parameters**
@@ -226,21 +226,21 @@ Response
 |lowestPay|Long|사진작가의 최저 가격|
 |paymentImage|string|가격표 이미지|
 |bio|string|사진 작가 소개|
-|images||사진 작가 대표 이미지. 최대 10개 / `image1`~`image10`으로 구성|
-|areas||사진 작가 활동 지역 리스트 / `areaId`, `metropolitan`, `city`로 구성|
+|images||사진 작가 대표 이미지. 최대 10개<br>`image1`~`image10`으로 구성|
+|areas||사진 작가 활동 지역 리스트<br>`areaId`, `metropolitan`, `city`로 구성|
 |areaId|Long|지역 ID|
 |metropolitan|string|지역 대분류|
 |city|string|지역 소분류|
-|unableSchedules||불가 스케줄 리스트 / `unableDates`로 구성|
-|unableDates|LocalDateTime|불가 날짜. `yyyy-MM-ddThh:mm:ss`|
-|sns||sns 리스트 / `hompage`, `instagram`, `kakaoChannel`, `twitter`, `naverBlog`로 구성|
-|specialList||사진 작가 전문분야 리스트 / `keywords`로 구성|
-|keywords|ENUM|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
-|tags||사진 작가 태그 리스트 / `tag1`, `tag2`, `tag3`로 구성|
-|review||리뷰 관련 / `totalReview`, `averageScore`, `reviews`로 구성|
+|unableSchedules||불가 스케줄 리스트<br>`unableDates`로 구성|
+|unableDates|LocalDateTime|불가 날짜<br>`yyyy-MM-ddThh:mm:ss`|
+|sns||sns<br>`hompage`, `instagram`, `kakaoChannel`, `twitter`, `naverBlog`로 구성|
+|specialList||사진 작가 전문분야 리스트<br>`keywords`로 구성|
+|keywords|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tags||사진 작가 태그 리스트<br>`tag1`, `tag2`, `tag3`로 구성|
+|review||리뷰 관련<br>`totalReview`, `averageScore`, `reviews`로 구성|
 |totalReview|Integer|사진 작가의 리뷰 개수|
 |averageScore|Double|사진 작가의 리뷰 평균 별점|
-|reviews||리뷰 리스트 / `reviewId`, `plan`, `score`, `image`, `title`, `comment`로 구성|
+|reviews||리뷰 리스트<br>`reviewId`, `plan`, `score`, `image`, `title`, `comment`로 구성|
 |reviewId|Long|리뷰 ID|
 |plan||예약 관련|
 |score|Integer|별점|
@@ -354,21 +354,21 @@ Response
 |lowestPay|Long|사진작가의 최저 가격|
 |paymentImage|string|가격표 이미지|
 |bio|string|사진 작가 소개|
-|images||사진 작가 대표 이미지. 최대 10개 / `image1`~`image10`으로 구성|
-|areas||사진 작가 활동 지역 리스트 / `areaId`, `metropolitan`, `city`로 구성|
+|images||사진 작가 대표 이미지. 최대 10개<br>`image1`~`image10`으로 구성|
+|areas||사진 작가 활동 지역 리스트<br>`areaId`, `metropolitan`, `city`로 구성|
 |areaId|Long|지역 ID|
 |metropolitan|string|지역 대분류|
 |city|string|지역 소분류|
-|unableSchedules||불가 스케줄 리스트 / `unableDates`로 구성|
-|unableDates|LocalDateTime|불가 날짜. `yyyy-MM-ddThh:mm:ss`|
-|sns||sns 리스트 / `hompage`, `instagram`, `kakaoChannel`, `twitter`, `naverBlog`로 구성|
-|specialList||사진 작가 전문분야 리스트 / `keywords`로 구성|
-|keywords|ENUM|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
-|tags||사진 작가 태그 리스트 / `tag1`, `tag2`, `tag3`로 구성|
-|review||리뷰 관련 / `totalReview`, `averageScore`, `reviews`로 구성|
+|unableSchedules||불가 스케줄 리스트<br>`unableDates`로 구성|
+|unableDates|LocalDateTime|불가 날짜<br>`yyyy-MM-ddThh:mm:ss`|
+|sns||sns<br>`hompage`, `instagram`, `kakaoChannel`, `twitter`, `naverBlog`로 구성|
+|specialList||사진 작가 전문분야 리스트<br>`keywords`로 구성|
+|keywords|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tags||사진 작가 태그 리스트<br>`tag1`, `tag2`, `tag3`로 구성|
+|review||리뷰 관련<br>`totalReview`, `averageScore`, `reviews`로 구성|
 |totalReview|Integer|사진 작가의 리뷰 개수|
 |averageScore|Double|사진 작가의 리뷰 평균 별점|
-|reviews||리뷰 리스트 / `reviewId`, `plan`, `score`, `image`, `title`, `comment`로 구성|
+|reviews||리뷰 리스트<br>`reviewId`, `plan`, `score`, `image`, `title`, `comment`로 구성|
 |reviewId|Long|리뷰 ID|
 |plan||예약 관련|
 |score|Integer|별점|
@@ -461,13 +461,13 @@ Response
 |nickname|string|사진작가의 닉네임|
 |lowestPay|Long|사진작가의 최저 가격|
 |image|string|사진 작가 대표 이미지 1개|
-|areas||사진 작가 활동 지역 리스트 / `areaId`, `metropolitan`, `city`로 구성|
+|areas||사진 작가 활동 지역 리스트<br>`areaId`, `metropolitan`, `city`로 구성|
 |areaId|Long|지역 ID|
 |metropolitan|string|지역 대분류|
 |city|string|지역 소분류|
-|specialList||사진 작가 전문분야 리스트 / `keywords`로 구성|
-|keywords|ENUM|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
-|tags||사진 작가 태그 리스트 / `tag1`, `tag2`, `tag3`로 구성|
+|specialList||사진 작가 전문분야 리스트<br>`keywords`로 구성|
+|keywords|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tags||사진 작가 태그 리스트<br>`tag1`, `tag2`, `tag3`로 구성|
 |totalReview|Integer|사진 작가의 리뷰 개수|
 |averageScore|Double|사진 작가의 리뷰 평균 별점|
 <br/>
@@ -537,13 +537,13 @@ Response
 |nickname|string|사진작가의 닉네임|
 |lowestPay|Long|사진작가의 최저 가격|
 |image|string|사진 작가 대표 이미지 1개|
-|areas||사진 작가 활동 지역 리스트 / `areaId`, `metropolitan`, `city`로 구성|
+|areas||사진 작가 활동 지역 리스트<br>`areaId`, `metropolitan`, `city`로 구성|
 |areaId|Long|지역 ID|
 |metropolitan|string|지역 대분류|
 |city|string|지역 소분류|
-|specialList||사진 작가 전문분야 리스트 / `keywords`로 구성|
-|keywords|ENUM|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
-|tags||사진 작가 태그 리스트 / `tag1`, `tag2`, `tag3`로 구성|
+|specialList||사진 작가 전문분야 리스트<br>`keywords`로 구성|
+|keywords|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tags||사진 작가 태그 리스트<br>`tag1`, `tag2`, `tag3`로 구성|
 |totalReview|Integer|사진 작가의 리뷰 개수|
 |averageScore|Double|사진 작가의 리뷰 평균 별점|
 <br/>
