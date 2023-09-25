@@ -1,14 +1,14 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**GET**  /photographers/me| [사진 작가 계정 정보 조회](#사진-작가-마이페이지-조회-GET--photographersme) |
-|**DELETE**  /hearts|[좋아요 취소](#좋아요-취소-DELETE--hearts)|
-|**GET**  /hearts|[좋아요 모아보기](#좋아요-모아보기-GET--hearts)|
+|📌 **GET**  /photographers/me| [사진 작가 계정 정보 조회](#사진-작가-마이페이지-조회-GET--photographersme) |
+|📌 **DELETE**  /hearts|[좋아요 취소](#좋아요-취소-DELETE--hearts)|
+|📌 **GET**  /hearts|[좋아요 모아보기](#좋아요-모아보기-GET--hearts)|
 
 <br />
 
 ## 사진 작가 마이페이지 조회 **GET**  /photographers/me  
-**Request Parameters**
+** 📌 Request Parameters**
 - Headers: Authorization
 
 
@@ -49,7 +49,7 @@
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 ```
 
@@ -142,8 +142,8 @@ Response
 ```
 
 
-## 좋아요 취소 **DELETE**  /hearts  
-**Request Parameters**
+## 📌 좋아요 취소 **DELETE**  /hearts  
+**📌 Request Parameters**
 - Headers: Authorization
 
 | Field | Type | Description |
@@ -162,7 +162,7 @@ Response
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 {
     "photographerId" : 23
@@ -179,7 +179,7 @@ Response
 ```
 
 ## 좋아요 모아보기 **GET**  /hearts  
-**Request Parameters**
+**📌 Request Parameters**
 - Headers: Authorization
 
 
@@ -204,7 +204,7 @@ Response
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 ```
 
