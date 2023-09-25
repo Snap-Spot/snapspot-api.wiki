@@ -40,7 +40,7 @@ Request
 }
 ```
 
-Response
+Response - 200 SUCCESS
 ```json
 {
     "nickname": "문서용 테스트",
@@ -48,11 +48,23 @@ Response
     "role": "ROLE_MEMBER"
 }
 ```
+
+Response - 500 이미 가입된 이메일인 경우
+```json
+{
+    "status": 500,
+    "error": "이미 가입된 이메일입니다.",
+    "code": "INTERNAL_SERVER_ERROR",
+    "message": "이미 가입된 이메일입니다.",
+    "details": "이미 가입된 이메일입니다."
+}
+```
 <br />
 
 ## 일반 로그인 **POST**  /auth/signin
 **Request Parameters**
 | Field | Type | Description |
+|:---|:---|:---|
 |email|string|사용자의 email. 하나만 존재할 수 있음|
 |password|string|{unique 조건 기입}, bcrypt로 암호화하여 저장됨|
 
@@ -95,6 +107,105 @@ Response - 500: 이메일 혹은 비밀번호가 올바르지 않은 경우
     "details": "Bad credentials"
 }
 ```
+
+<br/>
+
+## 카카오 회원가입 **POST**  /auth/kakao/signup  
+**Request Parameters**
+role에 다른 문자를 기입하면 400 Bad Request 에러가 발생할 수 있습니다.
+| Field | Type | Description |
+|:---|:---|:---|
+|role|string|`ROLE_PHOTOGRAPHER` 혹은 `ROLE_MEMBER`의 값을 가짐. 사용자의 역할을 나타냄|
+|accessToken|string|카카오에 /token 요청시 받는 accessToken|
+|refreshToken|string|카카오에 /token 요청시 받는 refreshToken|
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|role|string|`ROLE_PHOTOGRAPHER` 혹은 `ROLE_MEMBER`의 값을 가짐. 사용자의 역할을 나타냄|
+|email|string|사용자의 email. 하나만 존재할 수 있음|
+|nickname|string|사용자의 활동 이름. 여러 개 존재 가능|
+
+**예시 요청 / 응답**
+Request
+```json
+{
+  "accessToken": "string",
+  "refreshToken": "string",
+  "role": "ROLE_MEMBER"
+}
+```
+
+Response - 200 SUCCESS
+```json
+{
+    "nickname": "문서용 테스트",
+    "email": "document@gmail.com",
+    "role": "ROLE_MEMBER"
+}
+```
+
+Response - 500 이미 가입된 사용자일 때
+```json
+{
+    "status": 500,
+    "error": "이미 가입된 계정입니다.",
+    "code": "INTERNAL_SERVER_ERROR",
+    "message": "이미 가입된 계정입니다.",
+    "details": "이미 가입된 계정입니다."
+}
+```
+
+<br/>
+
+## 카카오 로그인 **POST**  /auth/kakao/signin
+**Request Parameters**=
+| Field | Type | Description |
+|:---|:---|:---|
+|accessToken|string|카카오에 /token 요청시 받는 accessToken|
+|refreshToken|string|카카오에 /token 요청시 받는 refreshToken|
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|email|string|사용자의 email. 하나만 존재할 수 있음|
+|token-accessToken|string|일반적인 인증에 사용되는, 유효 기간이 짧은 accessToken|
+|token-refresthToken|string|로그인 연장에 사용되는, 유효 기간이 긴 refreshToken|
+
+<br/>
+
+**예시 요청/응답**  
+Request
+```json
+{
+  "accessToken": "string",
+  "refreshToken": "string"
+}
+```
+
+Response - 200
+```json
+{
+  "email": "string",
+  "token": {
+    "accessToken": "string",
+    "refreshToken": "string"
+  }
+}
+```
+
+Response - 500 가입되지 않은 사용자일 때
+```json
+{
+    "status": 500,
+    "error": "PROD_KAKAO에 의해 가입되지 않은 사용자입니다.",
+    "code": "INTERNAL_SERVER_ERROR",
+    "message": "PROD_KAKAO에 의해 가입되지 않은 사용자입니다.",
+    "details": "PROD_KAKAO에 의해 가입되지 않은 사용자입니다."
+}
+```
+
+<br/>
 
 ## JWT가 만료될 시 발생하는 전역 응답
 **Response Parameters**
