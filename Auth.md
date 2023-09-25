@@ -5,6 +5,7 @@
 |**POST**  /auth/signin|[일반 로그인](#일반-로그인-post--authsignin)|
 |**POST**  /auth/kakao/signup|[카카오 회원가입](#카카오-회원가입-post--authkakaosignup)|
 |**POST**  /auth/kakao/signin|[카카오 로그인](#카카오-로그인-post--authkakaosignin)|
+|**POST**  /auth/reissue|[리프레시 토큰으로 로그인 연장](#리프레시-토큰으로-로그인-연장-post--authreissue)|
 |**ERROR**  JWT EXPIRE|[JWT 기한 만료 시 전역에서 발생](#JWT가-만료될-시-발생하는-전역-응답)
 
 <br />
@@ -207,7 +208,40 @@ Response - 500 가입되지 않은 사용자일 때
 
 <br/>
 
+## 리프레시 토큰으로 로그인 연장 **POST**  /auth/reissue
+refreshToken으로 새로운 accessToken을 발급합니다.
+**Request Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|token|string|refresh Token|
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|accessToken|string|일반적인 인증에 사용되는, 유효 기간이 짧은 accessToken|
+|refresthToken|string|로그인 연장에 사용되는, 유효 기간이 긴 refreshToken|
+
+**예시 요청/응답**  
+Request
+```json
+{
+  "token": "string"
+}
+```
+
+Response - 200 OK
+```json
+{
+  "accessToken": "string",
+  "refreshToken": "string"
+}
+```
+
+
+<br/>
+
 ## JWT가 만료될 시 발생하는 전역 응답
+accessToken과 refreshToken 모두 적용됩니다.
 **Response Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
