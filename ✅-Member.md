@@ -1,13 +1,13 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**GET**   /members/me| [고객 계정 정보 조회](#고객-계정-정보-조회-GET--membersme) |
-|**PUT**   /members/setting| [고객 계정 정보 수정](#고객-계정-정보-수정-PUT--memberssetting)|
+|📌 **GET**   /members/me| [고객 계정 정보 조회](#고객-계정-정보-조회-GET--membersme) |
+|📌 **PUT**   /members/setting| [고객 계정 정보 수정](#고객-계정-정보-수정-PUT--memberssetting)|
 
 <br />
 
-## 고객 계정 정보 조회 **GET**  /members/me
-**Request Parameters**
+## 📌 고객 계정 정보 조회 **GET**  /members/me
+**📌 Request Parameters**
 - Headers: Authorization
 <br>
 
@@ -24,7 +24,7 @@
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 
 ```
@@ -40,8 +40,8 @@ Response
 ```
 
 
-## 고객 계정 정보 수정 **PUT**  /members/setting
-**Request Parameters**
+## 📌 고객 계정 정보 수정 **PUT**  /members/setting
+**📌 Request Parameters**
 - Headers: Authorization
 
 | Field | Type | Description |
@@ -63,7 +63,7 @@ Response
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 {
     "email" : "yeji111111@email.com",
