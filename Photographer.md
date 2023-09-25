@@ -8,7 +8,7 @@
 <br />
 
 ## 사진 작가 마이페이지 조회 **GET**  /photographers/me  
-** 📌 Request Parameters**
+**📌 Request Parameters**
 - Headers: Authorization
 
 
