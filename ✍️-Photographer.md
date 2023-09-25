@@ -4,8 +4,10 @@
 |📌 **GET**  /photographers/me| [사진 작가 마이페이지 조회](#-사진-작가-마이페이지-조회-GET--photographersme) |
 |📌 **PUT**  /photographers/setting|[사진 작가 계정 정보 수정](#-사진-작가-계정-정보-수정-PUT--photographerssetting)|
 |📌 **PUT**  /photographers/me|[사진 작가 페이지 커스텀](#-사진-작가-페이지-커스텀-PUT--photographersme)|
-|📌 **GET**  /photographers/{photographerId}| [사진 작가 개별 조회](#-사진-작가-개별-조회-GET--photographers-photographerId) |
-
+|📌 **GET**  /photographers/{photographerId}| [사진 작가 개별 조회](#-사진-작가-개별-조회-GET--photographersphotographerId) |
+|**GET**  /photographers| [사진 작가 목록 조회](#-사진-작가-목록-조회-GET--photographersareaIdareaIdspecialspecialableDatedatesortsort) |
+|**GET**  /photographers/search?keyword={keyword}| [사진 작가 검색](#-사진-작가-검색-GET--photographerssearchkeywordkeyword) |
+|**GET**  /photographers/name| [사진 작가 이름 목록 조회](#-사진-작가-이름-목록-조회-GET--photographersname) |
 <br />
 
 ## 📌 사진 작가 마이페이지 조회 **GET**  /photographers/me  
@@ -440,5 +442,196 @@ Response
     },
     "isLiked": true
 }
+```
+
+
+## 사진 작가 목록 조회 **GET**  /photographers?areaId={areaId}&special={special}&ableDate={date}&sort={sort} 
+**Request Parameters**
+- areaId: Long
+- special: `COUPLE`(커플스냅), `FREIND`(우정스냅), `GRADUATION`(졸업스냅), `WEDDING`(웨딩스냅), `FAMILY`(가족스냅), `ETC`(기타)
+- date: `yyyy-MM-ddThh:mm:ss`
+- sort: `REVIEW`(리뷰 많은 순 정렬), `SCORE`(별점 높은 순 정렬), `PAY`(가격 낮은 순 정렬)
+
+<br>
+
+**Response Parameters - List**
+| Field | Type | Description |
+|:---|:---|:---|
+|photographerId|Long|사진작가 ID|
+|nickname|string|사진작가의 닉네임|
+|lowestPay|Long|사진작가의 최저 가격|
+|image|string|사진 작가 대표 이미지 1개|
+|areas||사진 작가 활동 지역 리스트 / `areaId`, `metropolitan`, `city`로 구성|
+|areaId|Long|지역 ID|
+|metropolitan|string|지역 대분류|
+|city|string|지역 소분류|
+|specialList||사진 작가 전문분야 리스트 / `keywords`로 구성|
+|keywords|ENUM|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tags||사진 작가 태그 리스트 / `tag1`, `tag2`, `tag3`로 구성|
+|totalReview|Integer|사진 작가의 리뷰 개수|
+|averageScore|Double|사진 작가의 리뷰 평균 별점|
+<br/>
+
+**예시 요청/응답**
+<br/>
+📌 Request
+```json
+```
+
+Response
+```json
+[
+    {
+        "photographerId": 1,
+        "nickname": "sunnasdfy",
+        "lowestPay": null,
+        "image": null,
+        "areas": [],
+        "specialList": {
+            "keywords": [
+                "FAMILY"
+            ]
+        },
+        "tags": {
+            "tag1": null,
+            "tag2": null,
+            "tag3": null
+        },
+        "totalReview": 1,
+        "averageScore": 5
+    },
+    {
+        "photographerId": 2,
+        "nickname": "sunnasrtdfgdfy",
+        "lowestPay": null,
+        "image": null,
+        "areas": [],
+        "specialList": {
+            "keywords": [
+                "FAMILY"
+            ]
+        },
+        "tags": {
+            "tag1": null,
+            "tag2": null,
+            "tag3": null
+        },
+        "totalReview": 0,
+        "averageScore": "NaN"
+    },
+    ...
+]
+```
+
+## 사진 작가 검색 **GET**  /photographers/search?keyword={keyword}
+**Request Parameters**
+- keyword: string
+<br>
+
+**Response Parameters - List**
+| Field | Type | Description |
+|:---|:---|:---|
+|nicknameResult||검색어를 닉네임으로 갖는 사진 작가 리스트|
+|areaResult||검색어에 해당하는 지역에서 활동하는 사진 작가 리스트|
+|photographerId|Long|사진작가 ID|
+|nickname|string|사진작가의 닉네임|
+|lowestPay|Long|사진작가의 최저 가격|
+|image|string|사진 작가 대표 이미지 1개|
+|areas||사진 작가 활동 지역 리스트 / `areaId`, `metropolitan`, `city`로 구성|
+|areaId|Long|지역 ID|
+|metropolitan|string|지역 대분류|
+|city|string|지역 소분류|
+|specialList||사진 작가 전문분야 리스트 / `keywords`로 구성|
+|keywords|ENUM|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|tags||사진 작가 태그 리스트 / `tag1`, `tag2`, `tag3`로 구성|
+|totalReview|Integer|사진 작가의 리뷰 개수|
+|averageScore|Double|사진 작가의 리뷰 평균 별점|
+<br/>
+
+**예시 요청/응답**
+<br/>
+📌 Request
+```json
+```
+
+Response
+```json
+{
+    "nicknameResult": [
+        {
+            "photographerId": 5,
+            "nickname": "서니서니",
+            "lowestPay": 100000,
+            "image": "https://test.image3.com",
+            "areas": [
+                {
+                    "areaId": 1,
+                    "metropolitan": "서울",
+                    "city": "강남/역삼/삼성/논현"
+                },
+                {
+                    "areaId": 2,
+                    "metropolitan": "서울",
+                    "city": "서초/신사/방배"
+                },
+                {
+                    "areaId": 3,
+                    "metropolitan": "서울",
+                    "city": "잠실/신천"
+                }
+            ],
+            "specialList": {
+                "keywords": [
+                    "WEDDING"
+                ]
+            },
+            "tags": {
+                "tag1": "웅냥",
+                "tag2": "발랄",
+                "tag3": "짱귀"
+            },
+            "totalReview": 0,
+            "averageScore": "NaN"
+        }
+    ],
+    "areaResult": [],
+    "recommend": null
+}
+```
+
+## 사진 작가 이름 목록 조회 **GET**  /photographers/name
+**Request Parameters**
+<br>
+
+**Response Parameters - List**
+| Field | Type | Description |
+|:---|:---|:---|
+|photographerId|Long|사진작가 ID|
+|nickname|string|사진작가의 닉네임|
+<br/>
+
+**예시 요청/응답**
+<br/>
+📌 Request
+```json
+```
+
+Response
+```json
+[
+    {
+        "photographerId": 1,
+        "nickname": "abc"
+    },
+    {
+        "photographerId": 2,
+        "nickname": "photo"
+    },
+    {
+        "photographerId": 3,
+        "nickname": "photo1"
+    },
+    ...
+]
 ```
 
