@@ -13,19 +13,19 @@
 | Field | Type | Description |
 |:---|:---|:---|
 |imageUrl|string|등록할 사진 URL|
-|photoDate|LocalDateTime|사진 촬영 일자. `yyyy-MM-ddThh:mm:ss`|
+|photoDate|LocalDateTime|사진 촬영 일자 <br/> `yyyy-MM-ddThh:mm:ss`|
 |location|string|사진 촬영 장소|
 |photographerId|Long|사진 작가 ID|
 |tag1|string|태그 1|
 |tag2|string|태그 2|
 |tag3|string|태그 3|
 
-**Response Parameters**
+**Response Parameters - List**
 | Field | Type | Description |
 |:---|:---|:---|
 |snapPhotoId|Long|베스트 스냅사진 ID|
 |imageUrl|string|등록한 사진 URL|
-|photoDate|LocalDateTime|사진 촬영 일자. `yyyy-MM-ddThh:mm:ss`|
+|photoDate|LocalDateTime|사진 촬영 일자 <br/> `yyyy-MM-ddThh:mm:ss`|
 |location|string|사진 촬영 장소|
 |photographerId|Long|사진 작가 ID|
 |tag1|string|태그 1|
