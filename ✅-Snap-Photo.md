@@ -1,13 +1,13 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|**POST**  /photos| [베스트 스냅사진 등록](#베스트-스냅사진-등록-POST--photos) |
-|**GET**  /photos|[베스트 스냅사진 모아보기](#베스트-스냅사진-모아보기-GET--photos)|
+|📌 **POST**  /photos| [베스트 스냅사진 등록](#베스트-스냅사진-등록-POST--photos) |
+|📌 **GET**  /photos|[베스트 스냅사진 모아보기](#베스트-스냅사진-모아보기-GET--photos)|
 
 <br />
 
 ## 베스트 스냅사진 등록 **POST**  /photos  
-**Request Parameters**
+**📌 Request Parameters**
 - Headers: Authorization
 
 | Field | Type | Description |
@@ -36,7 +36,7 @@
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 {
     "imageUrl": "http://image.co.kr",
@@ -66,7 +66,7 @@ Response
 ```
 
 ## 베스트 스냅사진 모아보기 **GET**  /photos  
-**Request Parameters**
+**📌 Request Parameters**
 - Headers: Authorization
 
 **Response Parameters**
@@ -85,7 +85,7 @@ Response
 
 **예시 요청/응답**
 <br/>
-Request
+📌 Request
 ```json
 {
     "imageUrl": "http://image.co.kr",
