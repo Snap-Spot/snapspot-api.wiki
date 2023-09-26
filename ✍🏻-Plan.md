@@ -15,24 +15,50 @@
 <br />
 
 ## 📌 촬영 일정 예약 신청(최초) **POST**  /plans
-* 고객이 사진 작가에게 스냅 사진 촬영 예약을 신청합니다.
-* Method: `POST`
-* URI: `/plans`
-* Request Body <br>
-  Headers: Authorization
+**📌 Request Parameters**
+- Headers: Authorization
+
+| Field | Type | Description |
+|:---|:---|:---|
+|photographerId|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|time|string|예약 시간|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|wishPlace|string|희망 장소|
+|request|string|요청사항|
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|string|예약 아이디|
+|customer|Long|고객 ID|
+|photographer|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|time|string|예약 시간|
+|wishPlace|string|희망 장소|
+|price|Long|가격|
+|request|string|요청사항|
+|status|string|촬영 진행 상태<br>`REQUEST` 예약 신청, `DEPOSIT` 입금 요청, `REFUSE` 예약 거절, `RESERVED` 예약 완료, `TODAY` 촬영 진행, `COMPLETE` 촬영 완료, `DELIVERY` 사진 전달, `CANCEL` 예약 취소|
+
+**예시 요청/응답**
+<br/>
+📌 Request
   ```json
   {
       "photographerId" : 19,
       "planDate" : "2022-11-01T14:00:00",
-      "time" : "12:30",
+      "time" : "14:00",
       "category" : "FRIEND",
       "people" : 4,
       "wishPlace" : "이화여자대학교",
       "request" : "잘 부탁드립니다!"
   }
   ```
-* Success Response
-  * HTTP Status Code: `201 Created`
+
+Response
   ```json
   {
       "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
@@ -41,7 +67,7 @@
       "planDate": "2022-11-01T14:00:00",
       "category": "FRIEND",
       "people": 4,
-      "time" : "12:30",
+      "time" : "14:00",
       "wishPlace": "이화여자대학교",
       "price": null,
       "request": "잘 부탁드립니다!",
