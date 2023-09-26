@@ -239,6 +239,7 @@ Response
 |code|string|OK|
 |message|string|스냅 사진 촬영 일정을 변경 요청했습니다.|
 |details|string|일반 고객이 스냅 사진 촬영 일정을 변경 요청했습니다.|
+<br>
 
 **예시 요청/응답**
 <br>
@@ -264,68 +265,65 @@ Response
 ```
 <br>
 
-
-## 📌 촬영 최종 완료 및 메일로 파일 전달
+## 📌 촬영 최종 완료 및 메일로 파일 전달 **PUT**  /plans/delivery
 **📌 Request Parameters**
 - Headers: Authorization
 
+| Key | Value | Description |
+|:---|:---|:---|
+|file|string|고객에게 전달할 스냅 사진 파일|
+|json||`planId`, `contents`로 구성|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|contents|string|전달할 메세지 내용|
 
 **Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|status|number|200|
+|code|string|OK|
+|message|string|스냅 사진 파일을 전달했습니다.|
+|details|string|사진 작가가 스냅 사진을 전달했습니다.|
+<br>
 
 **예시 요청/응답**
 <br>
 📌 Request
+```json
+```
 
 Response
-
-* 📌 사진 작가가 고객에게 스냅 사진 파일을 전달합니다. **PUT**  /plans/delivery
-**📌 Request Parameters**
-- Headers: Authorization
-
-
-**Response Parameters**
-
-**예시 요청/응답**
-<br>
-📌 Request
-
-Response
-
-* Method: `PUT`
-* URI: `/plans/delivery`
-* Request Body <br>
-  Headers: Authorization
-  ![img.png](img.png)
-* Success Response
-  * HTTP Status Code: `200 OK`
-  ```json
-  {
-      "status": 200,
-      "code": "OK",
-      "message": "스냅 사진 파일을 전달했습니다.",
-      "details": "사진 작가가 스냅 사진을 전달했습니다."
-  }
-  ```
+```json
+{
+    "status": 200,
+    "code": "OK",
+    "message": "스냅 사진 파일을 전달했습니다.",
+    "details": "사진 작가가 스냅 사진을 전달했습니다."
+}
+```
 <br>
 
 ## 📌 촬영 일정 취소 **PUT**  /plans/cancel
 **📌 Request Parameters**
 - Headers: Authorization
 
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|reason|string|취소 사유 포함한 메세지 내용|
+|refundAccount|string|환불받을 계좌|
 
 **Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|status|number|200|
+|code|string|OK|
+|message|string|스냅 사진 촬영 일정을 취소했습니다.|
+|details|string|사진 작가 혹은 일반 고객이 스냅 사진 촬영 일정을 취소했습니다.|
+<br>
 
 **예시 요청/응답**
 <br>
 📌 Request
-
-Response
-
-* 사진 작가 또는 고객이 스냅 사진 촬영 일정을 취소합니다.
-* Method: `PUT`
-* URI: `/plans/cancel`
-* Request Body <br>
-  Headers: Authorization
   ```json
   {
       "planId" : "57351f46-e6b7-4fd6-b826-174a71a71284",
@@ -333,8 +331,8 @@ Response
       "refundAccount" : "신한은행 2222-4444"
   }
   ```
-* Success Response
-  * HTTP Status Code: `200 OK`
+
+Response
   ```json
   {
       "status": 200,
@@ -343,8 +341,6 @@ Response
       "details": "사진 작가 혹은 일반 고객이 스냅 사진 촬영 일정을 취소했습니다."
   }
   ```
-
-
 
 ## 사진 촬영 예약 개별 조회
 * 촬영 예약 개별 조회 기능입니다.
