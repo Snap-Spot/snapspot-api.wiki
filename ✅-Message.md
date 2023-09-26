@@ -2,7 +2,7 @@
 | URI | Description |
 |:---|:---:|
 |**POST**  /messages | [메세지 전송](#-메세지-전송-post--messages) |
-|**GET**  /messages/{planId} | [개별 촬영 일정에 대한 메세지 전체 조회]() |
+|**GET**  /messages/{planId} | [개별 촬영 일정에 대한 메세지 전체 조회](#-개별-촬영-일정에-대한-메세지-전체-조회-get--messages) |
 
 ## 📌 메세지 전송 **POST**  /messages
 **Request Hedaer**
