@@ -224,14 +224,45 @@ Response
 **📌 Request Parameters**
 - Headers: Authorization
 
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|reason|string|메세지 내용: 일정 변경 사유|
+|planDate|LocalDateTime|변경 신청한 예약 날짜|
+|time|string|변경 신청한 예약 시간|
+|people|Long|변경 신청한 인원|
 
 **Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|status|number|200|
+|code|string|OK|
+|message|string|스냅 사진 촬영 일정을 변경 요청했습니다.|
+|details|string|일반 고객이 스냅 사진 촬영 일정을 변경 요청했습니다.|
 
 **예시 요청/응답**
 <br>
 📌 Request
+```json
+{
+    "planId" : "f2ce844d-1b18-480f-ac78-548818e5c417",
+    "reason" : "촬영 인원 및 시간 변경",
+    "planDate" : "2022-11-05T17:00:00",
+    "time" : "17:00",
+    "people" : 3
+}
+```
 
 Response
+```json
+{
+    "status": 200,
+    "code": "OK",
+    "message": "스냅 사진 촬영 일정을 변경 요청했습니다.",
+    "details": "일반 고객이 스냅 사진 촬영 일정을 변경 요청했습니다."
+}
+```
+<br>
 
 
 ## 📌 촬영 최종 완료 및 메일로 파일 전달
