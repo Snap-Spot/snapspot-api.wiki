@@ -23,7 +23,36 @@
 **Response Body**
 | Field | Type | Description |
 |:---|:---|:---|
-|status|number| - |
-|code|string| - |
-|message|string| - |
-|details|string| - |
+|status|number|200|
+|code|string|OK|
+|message|string|메세지가 성공적으로 전송되었습니다.|
+|details|string|메세지가 성공적으로 전송되었습니다.|
+
+<br>
+
+**Example Request**
+```json
+{
+  "Header": {
+    "Authorization":""
+  }
+}
+```
+```json
+{
+  "planId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "contents": "string"
+}
+```
+
+<br>
+
+**Example Response**
+```json
+{
+  "status": 0,
+  "code": "string",
+  "message": "string",
+  "details": "string"
+}
+```
