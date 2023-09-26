@@ -16,3 +16,14 @@ Welcome to the snapspot-api wiki!
 |code|string| - |
 |message|string| - |
 |details|string| - |
+
+<br>
+
+**공통 헤더 Request Header**
+```json
+{
+  "Header": {
+    "Authorization":""
+  }
+}
+```
