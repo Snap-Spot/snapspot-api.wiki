@@ -2,8 +2,8 @@
 | URI | Description |
 |:---|:---:|
 |📌 **POST**  /plans| [촬영 일정 예약 신청(최초)]() |
-|📌 **PUT**  /plans/refuse | [촬영 일정 예약 거절]()|
 |📌 **PUT**  /plans/deposit | [촬영 일정에 대한 입금 요청]()|
+|📌 **PUT**  /plans/refuse | [촬영 일정 예약 거절]()|
 |📌 **PUT**  /plans/reserve | [촬영 일정에 대한 입금 확인]()|
 |📌 **PUT**  /plans/delivery | [촬영 최종 완료 및 메일로 파일 전달]()|
 |📌 **PUT**  /plans/change | [촬영 일정 변경 요청]()|
@@ -17,7 +17,6 @@
 ## 📌 촬영 일정 예약 신청(최초) **POST**  /plans
 **📌 Request Parameters**
 - Headers: Authorization
-
 | Field | Type | Description |
 |:---|:---|:---|
 |photographerId|Long|사진작가 ID|
@@ -50,8 +49,8 @@
   ```json
   {
       "photographerId" : 19,
-      "planDate" : "2022-11-01T14:00:00",
-      "time" : "14:00",
+      "planDate" : "2022-11-01T12:30:00",
+      "time" : "12:30",
       "category" : "FRIEND",
       "people" : 4,
       "wishPlace" : "이화여자대학교",
@@ -65,10 +64,10 @@ Response
       "planId": "f2ce844d-1b18-480f-ac78-548818e5c417",
       "customer": 21,
       "photographer": 19,
-      "planDate": "2022-11-01T14:00:00",
+      "planDate": "2022-11-01T12:30:00",
       "category": "FRIEND",
       "people": 4,
-      "time" : "14:00",
+      "time" : "12:30",
       "wishPlace": "이화여자대학교",
       "price": null,
       "request": "잘 부탁드립니다!",
@@ -77,14 +76,77 @@ Response
   ```
 <br>
 
-## 📌 촬영 일정 예약 거절 **PUT**  /plans/refuse
+## 📌 스냅 사진 촬영 비용 입금 요청 **PUT**  /plans/deposit
 **📌 Request Parameters**
 - Headers: Authorization
-
 | Field | Type | Description |
 |:---|:---|:---|
 |planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
-|contents|string|전송할 메세지 내용|
+|price|Long|가격|
+|placeName|string|촬영 장소|
+|placeAddress|string|촬영 주소|
+|message|string|입금 계좌 포함한 메세지 내용|
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|customer|Long|고객 ID|
+|photographer|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|wishPlace|string|희망 장소|
+|time|string|예약 시간|
+|request|string|요청사항|
+|price|Long|가격|
+|placeName|string|촬영 장소|
+|placeAddress|string|촬영 주소|
+|message|string|입금 계좌 포함한 메세지 내용|
+|status|string|촬영 진행 상태: `DEPOSIT` 입금 요청|
+<br>
+
+**예시 요청/응답**
+<br>
+📌 Request
+  ```json
+  {
+      "planId" : "57351f46-e6b7-4fd6-b826-174a71a71284",
+      "price" : 120000,
+      "placeName" : "여의도 한강공원",
+      "placeAddress" : "서울특별시 영등포구 여의동로 330",
+      "message" : "입금 계좌는 국민은행 1234-5678입니다."
+  }
+  ```
+
+Response
+  ```json
+  {
+      "planId": "57351f46-e6b7-4fd6-b826-174a71a71284",
+      "customer": 25,
+      "photographer": 14,
+      "planDate": "2022-11-10 12:30",
+      "category": "COUPLE",
+      "people": 2,
+      "wishPlace": "한강공원",
+      "time" : "12:30",
+      "request": "잘 부탁드립니다!",
+      "price": 120000,
+      "placeName": "여의도 한강공원",
+      "placeAddress": "서울특별시 영등포구 여의동로 330",
+      "message": "입금 계좌는 국민은행 1234-5678입니다.",
+      "status": "DEPOSIT"
+  }
+  ```
+<br>
+
+## 📌 촬영 일정 예약 거절 **PUT**  /plans/refuse
+**📌 Request Parameters**
+- Headers: Authorization
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|contents|string|거절 사유 포함한 메세지 내용|
 
 **Response Parameters**
 | Field | Type | Description |
@@ -115,54 +177,6 @@ Response
   }
   ```
 <br>
-
-## 스냅 사진 촬영 비용 입금 요청
-**📌 Request Parameters**
-- Headers: Authorization
-
-
-**Response Parameters**
-
-**예시 요청/응답**
-<br>
-📌 Request
-
-Response
-
-* 사진 작가가 고객에게 스냅 사진 촬영 비용 입금을 요청합니다.
-* Method: `PUT`
-* URI: `/plans/deposit`
-* Request Body <br>
-  Headers: Authorization
-  ```json
-  {
-      "planId" : "57351f46-e6b7-4fd6-b826-174a71a71284",
-      "price" : 120000,
-      "placeName" : "여의도 한강공원",
-      "placeAddress" : "서울특별시 영등포구 여의동로 330",
-      "message" : "입금 계좌는 국민은행 1234-5678입니다."
-  }
-  ```
-* Success Response
-  * HTTP Status Code: `200 OK`
-  ```json
-  {
-      "planId": "57351f46-e6b7-4fd6-b826-174a71a71284",
-      "customer": 25,
-      "photographer": 14,
-      "planDate": "2022-11-10 12:30",
-      "category": "COUPLE",
-      "people": 2,
-      "wishPlace": "한강공원",
-      "time" : "12:30",
-      "request": "잘 부탁드립니다!",
-      "price": 120000,
-      "placeName": "여의도 한강공원",
-      "placeAddress": "서울특별시 영등포구 여의동로 330",
-      "message": "입금 계좌는 국민은행 1234-5678입니다.",
-      "status": "DEPOSIT"
-  }
-  ```
 
 ## 스냅 사진 촬영 예약 완료
 **📌 Request Parameters**
