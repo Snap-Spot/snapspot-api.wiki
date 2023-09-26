@@ -75,6 +75,7 @@ Response
       "status": "REQUEST"
   }
   ```
+<br>
 
 ## 📌 촬영 일정 예약 거절 **PUT**  /plans/refuse
 **📌 Request Parameters**
@@ -112,6 +113,7 @@ Response
       "details": "사진 작가가 스냅 사진 촬영 예약을 거절했습니다."
   }
   ```
+<br>
 
 ## 스냅 사진 촬영 비용 입금 요청
 **📌 Request Parameters**
