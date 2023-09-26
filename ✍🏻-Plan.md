@@ -41,7 +41,7 @@
 |wishPlace|string|희망 장소|
 |price|Long|가격|
 |request|string|요청사항|
-|status|string|촬영 진행 상태<br>`REQUEST` 예약 신청, `DEPOSIT` 입금 요청, `REFUSE` 예약 거절, `RESERVED` 예약 완료, `TODAY` 촬영 진행, `COMPLETE` 촬영 완료, `DELIVERY` 사진 전달, `CANCEL` 예약 취소|
+|status|string|촬영 진행 상태: `REQUEST` 예약 신청|
 <br>
 
 **예시 요청/응답**
@@ -76,10 +76,28 @@ Response
   }
   ```
 
-## 스냅 사진 촬영 예약 거절 및 취소
-* 사진 작가가 신청된 스냅 사진 촬영 예약을 거절 및 취소합니다.
-* Method: `PUT`
-* URI: `/plans/refuse`
+## 📌 촬영 일정 예약 거절 **PUT**  /plans/refuse
+**📌 Request Parameters**
+- Headers: Authorization
+
+| Field | Type | Description |
+|:---|:---|:---|
+|photographerId|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|time|string|예약 시간|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|wishPlace|string|희망 장소|
+|request|string|요청사항|
+
+**Response Parameters**
+
+**예시 요청/응답**
+<br>
+📌 Request
+
+Response
+
 * Request Body <br>
   Headers: Authorization
   ```json
@@ -100,6 +118,18 @@ Response
   ```
 
 ## 스냅 사진 촬영 비용 입금 요청
+**📌 Request Parameters**
+- Headers: Authorization
+
+
+**Response Parameters**
+
+**예시 요청/응답**
+<br>
+📌 Request
+
+Response
+
 * 사진 작가가 고객에게 스냅 사진 촬영 비용 입금을 요청합니다.
 * Method: `PUT`
 * URI: `/plans/deposit`
@@ -136,6 +166,18 @@ Response
   ```
 
 ## 스냅 사진 촬영 예약 완료
+**📌 Request Parameters**
+- Headers: Authorization
+
+
+**Response Parameters**
+
+**예시 요청/응답**
+<br>
+📌 Request
+
+Response
+
 * 사진 작가가 촬영 비용 입금을 확인하고 예약 일정을 확정하여 예약을 완료합니다.
 * Method: `PUT`
 * URI: `/plans/reserve`
@@ -159,6 +201,18 @@ Response
   ```
 
 ## 스냅 사진 촬영 일정 취소
+**📌 Request Parameters**
+- Headers: Authorization
+
+
+**Response Parameters**
+
+**예시 요청/응답**
+<br>
+📌 Request
+
+Response
+
 * 사진 작가 또는 고객이 스냅 사진 촬영 일정을 취소합니다.
 * Method: `PUT`
 * URI: `/plans/cancel`
@@ -183,6 +237,18 @@ Response
   ```
 
 ## 스냅 사진 파일 전달
+**📌 Request Parameters**
+- Headers: Authorization
+
+
+**Response Parameters**
+
+**예시 요청/응답**
+<br>
+📌 Request
+
+Response
+
 * 사진 작가가 고객에게 스냅 사진 파일을 전달합니다.
 * Method: `PUT`
 * URI: `/plans/delivery`
