@@ -45,7 +45,7 @@ Response
 **Response Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
-|pageNumber|number|page 번호: 0부터 시작(1-900 사이 난수 생성)|
+|pageNumber|number|page 번호: 0부터 시작(1-90 사이 난수 생성)|
 |size|number|데이터의 개수: 미지정 시 48개|
 |total|number|데이터 총 개수|
 |images|object|객체 list|
