@@ -93,6 +93,7 @@ Response
 |code|string|OK|
 |message|string|스냅 사진 촬영 예약 거절 및 취소|
 |details|string|사진 작가가 스냅 사진 촬영 예약을 거절했습니다.|
+<br>
 
 **예시 요청/응답**
 <br>
