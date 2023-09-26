@@ -12,7 +12,7 @@
 |**GET**  /plans/photographer| [사진작가의 촬영 전체 조회]() |
 |**GET**  /plans/photographer/client| [사진작가의 촬영 전체 조회(클라이언트 화면 정렬에 필요)]() |
 |**GET**  /plans/member| [일반고객의 촬영 전체 조회]() |
-<br />
+<br>
 
 ## 📌 촬영 일정 예약 신청(최초) **POST**  /plans
 **📌 Request Parameters**
@@ -45,7 +45,7 @@
 <br>
 
 **예시 요청/응답**
-<br/>
+<br>
 📌 Request
   ```json
   {
