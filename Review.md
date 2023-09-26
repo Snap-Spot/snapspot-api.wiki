@@ -21,7 +21,7 @@
 |score|number|별점|
 |title|string|리뷰 제목|
 |comment|string|리뷰 본문|
-|image|string|리뷰에 첨부되는 url|
+|image|string|리뷰에 첨부되는 이미지 url|
 
 <br>
 
@@ -63,4 +63,75 @@
   "message": "string",
   "details": "string"
 }
+```
+
+## 📌 **GET**  /review/photographer  사진 작가 계정에서 고객이 쓴 리뷰 조회
+**Request Header**
+| Field | Type | Description |
+|:---|:---|:---|
+|Authorization|JWT|AccessToken|
+
+<br>
+
+**Response Body(List)**
+| Field | Type | Description |
+|:---|:---|:---|
+|reviewId|number|리뷰에 대한 고유번호|
+|plan|object|plan에 대한 정보|
+|score|number|review 점수|
+|title|string|리뷰 제목|
+|comment|string|리뷰 본문|
+|image|string|리뷰에 첨부되는 이미지 url|
+
+- plan
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|plan을 개별적으로 구별하는 id|
+|customer|object|고객에 대한 정보|
+|photographer|object|사진작가에 대한 정보|
+
+- customer, photographer
+| Field | Type | Description |
+|:---|:---|:---|
+|email|string| 이메일 |
+|nickname|string|사용하는 이름|
+|profile|string|프로필 사진|
+|role|enum(string)|ROLE_PHOTOGRAPHER | ROLE_MEMBER|
+
+<br>
+
+**Example Response**
+```json
+[
+  {
+    "reviewId": 0,
+    "plan": {
+      "planId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+      "customer": {
+        "email": "string",
+        "nickname": "string",
+        "profile": "string",
+        "role": "ROLE_MEMBER"
+      },
+      "photographer": {
+        "email": "string",
+        "nickname": "string",
+        "profile": "string",
+        "role": "ROLE_MEMBER"
+      },
+      "planDate": "2023-09-26T07:57:21.731Z",
+      "time": "string",
+      "category": "COUPLE",
+      "people": 0,
+      "wishPlace": "string",
+      "price": 0,
+      "request": "string",
+      "status": "REQUEST"
+    },
+    "score": 0,
+    "image": "string",
+    "title": "string",
+    "comment": "string"
+  }
+]
 ```
