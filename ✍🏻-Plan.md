@@ -17,6 +17,7 @@
 ## 📌 촬영 일정 예약 신청(최초) **POST**  /plans
 **📌 Request Parameters**
 - Headers: Authorization
+
 | Field | Type | Description |
 |:---|:---|:---|
 |photographerId|Long|사진작가 ID|
@@ -79,6 +80,7 @@ Response
 ## 📌 스냅 사진 촬영 비용 입금 요청 **PUT**  /plans/deposit
 **📌 Request Parameters**
 - Headers: Authorization
+
 | Field | Type | Description |
 |:---|:---|:---|
 |planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
@@ -143,6 +145,7 @@ Response
 ## 📌 촬영 일정 예약 거절 **PUT**  /plans/refuse
 **📌 Request Parameters**
 - Headers: Authorization
+
 | Field | Type | Description |
 |:---|:---|:---|
 |planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
