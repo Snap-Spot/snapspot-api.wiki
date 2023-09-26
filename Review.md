@@ -65,6 +65,8 @@
 }
 ```
 
+<br>
+
 ## 📌 **GET**  /review/photographer  사진 작가 계정에서 고객이 쓴 리뷰 조회
 **Request Header**
 | Field | Type | Description |
@@ -84,6 +86,7 @@
 |image|string|리뷰에 첨부되는 이미지 url|
 
 - plan
+
 | Field | Type | Description |
 |:---|:---|:---|
 |planId|uuid|plan을 개별적으로 구별하는 id|
@@ -91,6 +94,7 @@
 |photographer|object|사진작가에 대한 정보|
 
 - customer, photographer
+
 | Field | Type | Description |
 |:---|:---|:---|
 |email|string| 이메일 |
