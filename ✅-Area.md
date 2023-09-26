@@ -33,7 +33,7 @@ Response
 }
 ```
 
-## 지역 개별 조회 **GET**  /areas/{areaId}  
+## 지역 개별 조회 **GET**  /areas/feed?page={page}&size={size}
 **Request Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
