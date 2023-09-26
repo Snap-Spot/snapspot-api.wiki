@@ -5,8 +5,8 @@
 |📌 **PUT**  /plans/deposit | [촬영 일정에 대한 입금 요청]()|
 |📌 **PUT**  /plans/refuse | [촬영 일정 예약 거절]()|
 |📌 **PUT**  /plans/reserve | [촬영 일정에 대한 입금 확인]()|
-|📌 **PUT**  /plans/delivery | [촬영 최종 완료 및 메일로 파일 전달]()|
 |📌 **PUT**  /plans/change | [촬영 일정 변경 요청]()|
+|📌 **PUT**  /plans/delivery | [촬영 최종 완료 및 메일로 파일 전달]()|
 |📌 **PUT**  /plans/cancel | [촬영 일정 취소]()|
 |**GET**  /plans/{planId}| [촬영 개별 조회]() |
 |**GET**  /plans/photographer| [사진작가의 촬영 전체 조회]() |
@@ -181,7 +181,46 @@ Response
   ```
 <br>
 
-## 스냅 사진 촬영 예약 완료
+## 📌 촬영 일정에 대한 입금 확인 **PUT**  /plans/reserve
+**📌 Request Parameters**
+- Headers: Authorization
+
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|contents|string|촬영 안내사항 포함한 메세지 내용|
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|status|number|200|
+|code|string|OK|
+|message|string|스냅 사진 예약이 완료되었습니다.|
+|details|string|사진 작가가 촬영에 대한 입금을 확인했고, 촬영 일정을 픽스했습니다.|
+<br>
+
+**예시 요청/응답**
+<br>
+📌 Request
+  ```json
+  {
+      "planId" : "57351f46-e6b7-4fd6-b826-174a71a71284",
+      "contents" : "입금 확인되었습니다. 촬영 시 소품은 자유롭게 사용 가능합니다! 촬영일에 뵙겠습니다^^"
+  }
+  ```
+
+Response
+  ```json
+  {
+      "status": 200,
+      "code": "OK",
+      "message": "스냅 사진 예약이 완료되었습니다.",
+      "details": "사진 작가가 촬영에 대한 입금을 확인했고, 촬영 일정을 픽스했습니다."
+  }
+  ```
+<br>
+
+## 📌 촬영 일정 변경 요청 **PUT**  /plans/change
 **📌 Request Parameters**
 - Headers: Authorization
 
@@ -194,29 +233,51 @@ Response
 
 Response
 
-* 사진 작가가 촬영 비용 입금을 확인하고 예약 일정을 확정하여 예약을 완료합니다.
+
+## 📌 촬영 최종 완료 및 메일로 파일 전달
+**📌 Request Parameters**
+- Headers: Authorization
+
+
+**Response Parameters**
+
+**예시 요청/응답**
+<br>
+📌 Request
+
+Response
+
+* 📌 사진 작가가 고객에게 스냅 사진 파일을 전달합니다. **PUT**  /plans/delivery
+**📌 Request Parameters**
+- Headers: Authorization
+
+
+**Response Parameters**
+
+**예시 요청/응답**
+<br>
+📌 Request
+
+Response
+
 * Method: `PUT`
-* URI: `/plans/reserve`
+* URI: `/plans/delivery`
 * Request Body <br>
   Headers: Authorization
-  ```json
-  {
-      "planId" : "57351f46-e6b7-4fd6-b826-174a71a71284",
-      "contents" : "입금 확인되었습니다. 촬영 시 소품은 자유롭게 사용 가능합니다! 촬영일에 뵙겠습니다^^"
-  }
-  ```
+  ![img.png](img.png)
 * Success Response
   * HTTP Status Code: `200 OK`
   ```json
   {
       "status": 200,
       "code": "OK",
-      "message": "스냅 사진 예약이 완료되었습니다.",
-      "details": "사진 작가가 촬영에 대한 입금을 확인했고, 촬영 일정을 픽스했습니다."
+      "message": "스냅 사진 파일을 전달했습니다.",
+      "details": "사진 작가가 스냅 사진을 전달했습니다."
   }
   ```
+<br>
 
-## 스냅 사진 촬영 일정 취소
+## 📌 촬영 일정 취소 **PUT**  /plans/cancel
 **📌 Request Parameters**
 - Headers: Authorization
 
@@ -252,35 +313,7 @@ Response
   }
   ```
 
-## 스냅 사진 파일 전달
-**📌 Request Parameters**
-- Headers: Authorization
 
-
-**Response Parameters**
-
-**예시 요청/응답**
-<br>
-📌 Request
-
-Response
-
-* 사진 작가가 고객에게 스냅 사진 파일을 전달합니다.
-* Method: `PUT`
-* URI: `/plans/delivery`
-* Request Body <br>
-  Headers: Authorization
-  ![img.png](img.png)
-* Success Response
-  * HTTP Status Code: `200 OK`
-  ```json
-  {
-      "status": 200,
-      "code": "OK",
-      "message": "스냅 사진 파일을 전달했습니다.",
-      "details": "사진 작가가 스냅 사진을 전달했습니다."
-  }
-  ```
 
 ## 사진 촬영 예약 개별 조회
 * 촬영 예약 개별 조회 기능입니다.
