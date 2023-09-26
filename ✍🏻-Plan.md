@@ -228,9 +228,9 @@ Response
 |:---|:---|:---|
 |planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
 |reason|string|메세지 내용: 일정 변경 사유|
-|planDate|LocalDateTime|변경 신청한 예약 날짜|
-|time|string|변경 신청한 예약 시간|
-|people|Long|변경 신청한 인원|
+|planDate|LocalDateTime|변경 요청한 예약 날짜|
+|time|string|변경 요청한 예약 시간|
+|people|Long|변경 요청한 인원|
 
 **Response Parameters**
 | Field | Type | Description |
