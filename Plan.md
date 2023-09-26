@@ -13,9 +13,6 @@
 |**GET**  /plans/photographer/client| [사진작가의 촬영 전체 조회(클라이언트 화면 정렬에 필요)]() |
 |**GET**  /plans/member| [일반고객의 촬영 전체 조회]() |
 
-
-# Plan
-
 ## 사진 촬영 예약 개별 조회
 * 촬영 예약 개별 조회 기능입니다.
 * Method: `GET`
