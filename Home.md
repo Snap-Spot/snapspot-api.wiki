@@ -6,3 +6,13 @@ Welcome to the snapspot-api wiki!
 🔥 API 수정 요청됨
 📌 Authorization 헤더 필요
 ```
+
+<br>
+
+**공통 응답 Response Body**
+| Field | Type | Description |
+|:---|:---|:---|
+|status|number| - |
+|code|string| - |
+|message|string| - |
+|details|string| - |
