@@ -305,6 +305,7 @@ Response
 ## 📌 촬영 일정 취소 **PUT**  /plans/cancel
 **📌 Request Parameters**
 - Headers: Authorization
+- Content-Type: multipart/form-data
 
 | Field | Type | Description |
 |:---|:---|:---|
