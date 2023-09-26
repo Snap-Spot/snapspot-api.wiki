@@ -42,6 +42,7 @@
 |price|Long|가격|
 |request|string|요청사항|
 |status|string|촬영 진행 상태<br>`REQUEST` 예약 신청, `DEPOSIT` 입금 요청, `REFUSE` 예약 거절, `RESERVED` 예약 완료, `TODAY` 촬영 진행, `COMPLETE` 촬영 완료, `DELIVERY` 사진 전달, `CANCEL` 예약 취소|
+<br>
 
 **예시 요청/응답**
 <br/>
