@@ -31,7 +31,7 @@
 **Response Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
-|planId|string|예약 아이디|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
 |customer|Long|고객 ID|
 |photographer|Long|사진작가 ID|
 |planDate|LocalDateTime|예약 날짜|
@@ -82,32 +82,28 @@ Response
 
 | Field | Type | Description |
 |:---|:---|:---|
-|photographerId|Long|사진작가 ID|
-|planDate|LocalDateTime|예약 날짜|
-|time|string|예약 시간|
-|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
-|people|Long|인원|
-|wishPlace|string|희망 장소|
-|request|string|요청사항|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|contents|string|전송할 메세지 내용|
 
 **Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|status|number|200|
+|code|string|OK|
+|message|string|스냅 사진 촬영 예약 거절 및 취소|
+|details|string|사진 작가가 스냅 사진 촬영 예약을 거절했습니다.|
 
 **예시 요청/응답**
 <br>
 📌 Request
-
-Response
-
-* Request Body <br>
-  Headers: Authorization
   ```json
   {
       "planId" : "57351f46-e6b7-4fd6-b826-174a71a71284",
       "contents" : "안녕하세요^^ 진심을 담아 자연스러운 모습을 담아내는 해피스냅입니다. 신청해주신 날은 다른 일정이 있어서 촬영이 어려울 것 같아요ㅜㅜ 혹시 11월 15일이나 17일은 어떠신가요? 날짜 괜찮으시다면 다시 예약 신청 부탁드립니다! 좋은 하루 보내세요~ 감사합니다^^"
   }
   ```
-* Success Response
-  * HTTP Status Code: `200 OK`
+
+Response
   ```json
   {
       "status": 200,
