@@ -1,7 +1,7 @@
 ## SUMMARY
 | URI | Description |
 |:---|:---:|
-|📌 **POST**  /plans| [촬영 일정 예약 신청(최초)](#-촬영-일정-예약-신청(최초)-POST--plans) |
+|📌 **POST**  /plans| [촬영 일정 예약 신청(최초)](#-촬영-일정-예약-신청최초-POST--plans) |
 |📌 **PUT**  /plans/deposit | [촬영 일정에 대한 입금 요청](#-촬영-일정에-대한-입금-요청-PUT--plansdeposit) |
 |📌 **PUT**  /plans/refuse | [촬영 일정 예약 거절](#-촬영-일정-예약-거절-PUT--plansrefuse) |
 |📌 **PUT**  /plans/reserve | [촬영 일정에 대한 입금 확인](#-촬영-일정에-대한-입금-확인-PUT--plansreserve) |
@@ -10,7 +10,7 @@
 |📌 **PUT**  /plans/cancel | [촬영 일정 취소](#-촬영-일정-취소-PUT--planscancel) |
 |📌 **GET**  /plans/{planId}| [촬영 개별 조회](#-촬영-개별-조회-GET--plansplanId) |
 |📌 **GET**  /plans/photographer| [사진작가의 촬영 전체 조회](#-사진작가의-촬영-전체-조회-GET--plansphotographer) |
-|📌 **GET**  /plans/photographer/client| [사진작가의 촬영 전체 조회(클라이언트 화면 정렬에 필요)](#-사진작가의-촬영-전체-조회(클라이언트-화면-정렬에-필요)-GET--plansphotographerclient) |
+|📌 **GET**  /plans/photographer/client| [사진작가의 촬영 전체 조회(클라이언트 화면 정렬에 필요)](#-사진작가의-촬영-전체-조회클라이언트-화면-정렬에-필요-GET--plansphotographerclient) |
 |📌 **GET**  /plans/member| [일반고객의 촬영 전체 조회](#-일반고객의-촬영-전체-조회-GET--plansmember) |
 <br>
 
@@ -77,7 +77,7 @@ Response
   ```
 <br>
 
-## 📌 스냅 사진 촬영 비용 입금 요청 **PUT**  /plans/deposit
+## 📌 촬영 일정에 대한 입금 요청 **PUT**  /plans/deposit
 **📌 Request Parameters**
 - Headers: Authorization
 
