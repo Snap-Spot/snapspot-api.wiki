@@ -477,6 +477,250 @@ Response
 <br>
 
 
+## 📌 사진작가의 촬영 전체 조회(클라이언트 화면 정렬에 필요) **GET**  /plans/photographer/client
+**📌 Request Parameters**
+- Headers: Authorization
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|request||요청된 촬영 일정 리스트|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|customer|Long|고객 ID|
+|photographer|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|time|string|예약 시간|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|wishPlace|string|희망 장소|
+|price|Long|가격|
+|request|string|요청사항|
+|status|string|촬영 진행 상태: `REQUEST` 예약 신청, `DEPOSIT` 입금 요청|
+|response||예약된 촬영 일정 리스트|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|customer|Long|고객 ID|
+|photographer|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|time|string|예약 시간|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|wishPlace|string|희망 장소|
+|price|Long|가격|
+|request|string|요청사항|
+|status|string|촬영 진행 상태: `RESERVED` 예약 완료, `TODAY` 촬영 진행, `COMPLETE` 촬영 완료|
+<br>
+
+**예시 요청/응답**
+<br>
+📌 Request
+```json
+```
+
+Response
+```json
+{
+    "request": [
+        {
+            "planId": "3bdb4bbb-fa41-49dd-a600-8d27eefb222b",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "time" : "12:30",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "REQUEST"
+        },
+        {
+            "planId": "55db891e-cb1f-439a-bbc9-81eef74fcb30",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "time" : "12:30",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "REQUEST"
+        },
+        {
+            "planId": "63e57713-dfa7-4020-8b50-4c1b71f37f49",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "time" : "12:30",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "REQUEST"
+        },
+        {
+            "planId": "a837aae4-8fcf-4b52-b022-f752d987fd4f",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "time" : "12:30",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "REQUEST"
+        },
+        {
+            "planId": "cfd4d397-43f1-4c80-93cd-cbf21f716cc5",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "time" : "12:30",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "REQUEST"
+        },
+        {
+            "planId": "ddf82a29-7a15-49e3-ab7f-80afa9610227",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "time" : "12:30",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "REQUEST"
+        },
+        {
+            "planId": "de054f04-e875-4596-8348-f55a6ba73108",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "time" : "12:30",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "REQUEST"
+        },
+        {
+            "planId": "f1079490-792d-4a61-97a2-21291c846831",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T12:30:00",
+            "time" : "12:30",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "REQUEST"
+        }
+    ],
+    "reserved": [
+        {
+            "planId": "5c510b42-a682-4f94-9854-2ba0942530e7",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T00:00:00",
+            "time" : "00:00",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "TODAY"
+        },
+        {
+            "planId": "67abe74e-208c-4f8d-b995-05baac263062",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T00:00:00",
+            "time" : "00:00",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "TODAY"
+        },
+        {
+            "planId": "b1649bec-20f3-4424-b3b7-c8d9aca97ca2",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T00:00:00",
+            "time" : "00:00",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "TODAY"
+        },
+        {
+            "planId": "f8328bf9-9f99-4576-950f-09c8203f8a00",
+            "customer": 7,
+            "photographer": 1,
+            "planDate": "2023-09-15T00:00:00",
+            "time" : "00:00",
+            "category": "COUPLE",
+            "people": 2,
+            "wishPlace": "한강공원",
+            "price": null,
+            "request": "잘 부탁드립니다!",
+            "status": "COMPLETE"
+        }
+    ]
+}
+```
+<br>
+
+## 📌 일반고객의 촬영 전체 조회 **GET**  /plans/member
+**📌 Request Parameters**
+- Headers: Authorization
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|customer|Long|고객 ID|
+|photographer|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|time|string|예약 시간|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|wishPlace|string|희망 장소|
+|request|string|요청사항|
+|price|Long|가격|
+|placeName|string|촬영 장소|
+|placeAddress|string|촬영 주소|
+|status|string|촬영 진행 상태<br>`REQUEST`, `DEPOSIT`, `REFUSE`, `RESERVED`, `TODAY`, `COMPLETE`, `DELIVERY`, `CANCEL`|
+|messages||메세지 리스트<br>`messageId`, `isMine`, `sender`, `contents`로 구성|
+|messageId|Long|메세지 ID|
+|isMine|boolean|사용자의 메세지인지(true) 상대의 메세지인지(false)를 구분|
+|sender|string|메세지 전송자의 계정 타입(MEMBER, PHOTOGRAPHER)|
+|contents|string|메세지 본문|
+<br>
+
+**예시 요청/응답**
+<br>
+📌 Request
+```json
+```
+
+Response
+<br>
+
+
+
 
 * 고객이 자신의 예약 내역을 모두 조회합니다.
 * Method: `GET`
