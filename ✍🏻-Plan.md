@@ -355,16 +355,20 @@ Response
 |customer|Long|고객 ID|
 |photographer|Long|사진작가 ID|
 |planDate|LocalDateTime|예약 날짜|
+|time|string|예약 시간|
 |category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
 |people|Long|인원|
 |wishPlace|string|희망 장소|
-|time|string|예약 시간|
 |request|string|요청사항|
 |price|Long|가격|
 |placeName|string|촬영 장소|
 |placeAddress|string|촬영 주소|
-|message|string|입금 계좌 포함한 메세지 내용|
-|status|string|촬영 진행 상태: `DEPOSIT` 입금 요청|
+|status|string|촬영 진행 상태<br>`REQUEST`, `DEPOSIT`, `REFUSE`, `RESERVED`, `TODAY`, `COMPLETE`, `DELIVERY`, `CANCEL`|
+|messages||메세지 리스트<br>`messageId`, `isMine`, `sender`, `contents`로 구성|
+|messageId|Long|메세지 ID|
+|isMine|boolean|사용자의 메세지인지(true) 상대의 메세지인지(false)를 구분|
+|sender|string|메세지 전송자의 계정 타입(MEMBER, PHOTOGRAPHER)|
+|contents|string|메세지 본문|
 <br>
 
 **예시 요청/응답**
@@ -380,6 +384,7 @@ Response
     "customer": 7,
     "photographer": 1,
     "planDate": "2023-09-15T12:30:00",
+    "time" : "12:30",
     "category": "COUPLE",
     "people": 2,
     "wishPlace": "한강공원",
@@ -423,88 +428,52 @@ Response
   }
   ```
 <br>
-
-* 촬영 예약 개별 조회 기능입니다.
-* Method: `GET`
-* URI: `/plans/{planId}`
-* Request Body <br>
-  Headers: Authorization(필수)
-  Body:
-```json
-  {
-    "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
-    "customer": 7,
-    "photographer": 1,
-    "planDate": "2023-09-15T12:30:00",
-    "category": "COUPLE",
-    "people": 2,
-    "wishPlace": "한강공원",
-    "request": "잘 부탁드립니다!",
-    "price": null,
-    "placeName": null,
-    "placeAddress": null,
-    "status": "DELIVERY",
-    "messages": [
-        {
-            "messageId": 1,
-            "isMine": true,
-            "sender": "MEMBER",
-            "contents": "hey"
-        },
-        {
-            "messageId": 2,
-            "isMine": true,
-            "sender": "MEMBER",
-            "contents": "hey"
-        },
-        {
-            "messageId": 3,
-            "isMine": true,
-            "sender": "MEMBER",
-            "contents": "hey"
-        },
-        {
-            "messageId": 4,
-            "isMine": false,
-            "sender": "PHOTOGRAPHER",
-            "contents": "hey"
-        },
-        {
-            "messageId": 5,
-            "isMine": false,
-            "sender": "PHOTOGRAPHER",
-            "contents": "나는야 사진작가"
-        }
-    ]
-  }
-  ```
 
 ## 📌 사진작가의 촬영 전체 조회 **GET**  /plans/photographer
 **📌 Request Parameters**
 - Headers: Authorization
 
-| Field | Type | Description |
-|:---|:---|:---|
-|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
-|reason|string|취소 사유 포함한 메세지 내용|
-|refundAccount|string|환불받을 계좌|
-
 **Response Parameters**
 | Field | Type | Description |
 |:---|:---|:---|
-|status|number|200|
-|code|string|OK|
-|message|string|스냅 사진 촬영 일정을 취소했습니다.|
-|details|string|사진 작가 혹은 일반 고객이 스냅 사진 촬영 일정을 취소했습니다.|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|customer|Long|고객 ID|
+|photographer|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|time|string|예약 시간|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|wishPlace|string|희망 장소|
+|price|Long|가격|
+|request|string|요청사항|
+|status|string|촬영 진행 상태<br>`REQUEST`, `DEPOSIT`, `REFUSE`, `RESERVED`, `TODAY`, `COMPLETE`, `DELIVERY`, `CANCEL`|
 <br>
 
 **예시 요청/응답**
 <br>
 📌 Request
-
-  ```
+```json
+```
 
 Response
+```json
+[
+  {
+        "planId": "57351f46-e6b7-4fd6-b826-174a71a71284",
+        "customer": 25,
+        "photographer": 14,
+        "planDate": "2022-11-10 12:30",
+        "time" : "12:30",
+        "category": "COUPLE",
+        "people": 2,
+        "wishPlace": "한강공원",
+        "price" : 120000,
+        "request": "잘 부탁드립니다!",
+        "status": "RESERVED"
+    },
+    "..."
+]
+```
 
 <br>
 
