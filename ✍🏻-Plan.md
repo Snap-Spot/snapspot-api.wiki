@@ -8,10 +8,10 @@
 |📌 **PUT**  /plans/change | [촬영 일정 변경 요청]()|
 |📌 **PUT**  /plans/delivery | [촬영 최종 완료 및 메일로 파일 전달]()|
 |📌 **PUT**  /plans/cancel | [촬영 일정 취소]()|
-|**GET**  /plans/{planId}| [촬영 개별 조회]() |
-|**GET**  /plans/photographer| [사진작가의 촬영 전체 조회]() |
-|**GET**  /plans/photographer/client| [사진작가의 촬영 전체 조회(클라이언트 화면 정렬에 필요)]() |
-|**GET**  /plans/member| [일반고객의 촬영 전체 조회]() |
+|📌 **GET**  /plans/{planId}| [촬영 개별 조회]() |
+|📌 **GET**  /plans/photographer| [사진작가의 촬영 전체 조회]() |
+|📌 **GET**  /plans/photographer/client| [사진작가의 촬영 전체 조회(클라이언트 화면 정렬에 필요)]() |
+|📌 **GET**  /plans/member| [일반고객의 촬영 전체 조회]() |
 <br>
 
 ## 📌 촬영 일정 예약 신청(최초) **POST**  /plans
@@ -268,6 +268,7 @@ Response
 ## 📌 촬영 최종 완료 및 메일로 파일 전달 **PUT**  /plans/delivery
 **📌 Request Parameters**
 - Headers: Authorization
+- Content-Type: multipart/form-data
 
 | Key | Value | Description |
 |:---|:---|:---|
@@ -305,7 +306,6 @@ Response
 ## 📌 촬영 일정 취소 **PUT**  /plans/cancel
 **📌 Request Parameters**
 - Headers: Authorization
-- Content-Type: multipart/form-data
 
 | Field | Type | Description |
 |:---|:---|:---|
@@ -344,7 +344,86 @@ Response
   ```
 <br>
 
-## 사진 촬영 예약 개별 조회
+## 📌 촬영 개별 조회 **GET**  /plans/{planId}
+**📌 Request Parameters**
+- Headers: Authorization
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|customer|Long|고객 ID|
+|photographer|Long|사진작가 ID|
+|planDate|LocalDateTime|예약 날짜|
+|category|string|`COUPLE` 커플스냅, `FREIND` 우정스냅, `GRADUATION` 졸업스냅, `WEDDING` 웨딩스냅, `FAMILY` 가족스냅, `ETC` 기타|
+|people|Long|인원|
+|wishPlace|string|희망 장소|
+|time|string|예약 시간|
+|request|string|요청사항|
+|price|Long|가격|
+|placeName|string|촬영 장소|
+|placeAddress|string|촬영 주소|
+|message|string|입금 계좌 포함한 메세지 내용|
+|status|string|촬영 진행 상태: `DEPOSIT` 입금 요청|
+<br>
+
+**예시 요청/응답**
+<br>
+📌 Request
+```json
+```
+
+Response
+```json
+  {
+    "planId": "18ad30a9-3fec-4013-b192-cf7252a42d26",
+    "customer": 7,
+    "photographer": 1,
+    "planDate": "2023-09-15T12:30:00",
+    "category": "COUPLE",
+    "people": 2,
+    "wishPlace": "한강공원",
+    "request": "잘 부탁드립니다!",
+    "price": null,
+    "placeName": null,
+    "placeAddress": null,
+    "status": "DELIVERY",
+    "messages": [
+        {
+            "messageId": 1,
+            "isMine": true,
+            "sender": "MEMBER",
+            "contents": "hey"
+        },
+        {
+            "messageId": 2,
+            "isMine": true,
+            "sender": "MEMBER",
+            "contents": "hey"
+        },
+        {
+            "messageId": 3,
+            "isMine": true,
+            "sender": "MEMBER",
+            "contents": "hey"
+        },
+        {
+            "messageId": 4,
+            "isMine": false,
+            "sender": "PHOTOGRAPHER",
+            "contents": "hey"
+        },
+        {
+            "messageId": 5,
+            "isMine": false,
+            "sender": "PHOTOGRAPHER",
+            "contents": "나는야 사진작가"
+        }
+    ]
+  }
+  ```
+<br>
+
 * 촬영 예약 개별 조회 기능입니다.
 * Method: `GET`
 * URI: `/plans/{planId}`
@@ -400,7 +479,35 @@ Response
   }
   ```
 
-## 작가 촬영 요청 목록 조회
+## 📌 사진작가의 촬영 전체 조회 **GET**  /plans/photographer
+**📌 Request Parameters**
+- Headers: Authorization
+
+| Field | Type | Description |
+|:---|:---|:---|
+|planId|uuid|촬영 일정을 개별적으로 구별하는 ID|
+|reason|string|취소 사유 포함한 메세지 내용|
+|refundAccount|string|환불받을 계좌|
+
+**Response Parameters**
+| Field | Type | Description |
+|:---|:---|:---|
+|status|number|200|
+|code|string|OK|
+|message|string|스냅 사진 촬영 일정을 취소했습니다.|
+|details|string|사진 작가 혹은 일반 고객이 스냅 사진 촬영 일정을 취소했습니다.|
+<br>
+
+**예시 요청/응답**
+<br>
+📌 Request
+
+  ```
+
+Response
+
+<br>
+
 * 고객이 자신의 예약 내역을 모두 조회합니다.
 * Method: `GET`
 * URI: `/plans/photographer/client`
