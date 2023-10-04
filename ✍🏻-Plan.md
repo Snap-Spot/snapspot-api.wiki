@@ -363,6 +363,8 @@ Response
 |price|Long|가격|
 |placeName|string|촬영 장소|
 |placeAddress|string|촬영 주소|
+|x|string|촬영 x좌표|
+|y|string|촬영 y좌표|
 |status|string|촬영 진행 상태<br>`REQUEST`, `DEPOSIT`, `REFUSE`, `RESERVED`, `TODAY`, `COMPLETE`, `DELIVERY`, `CANCEL`|
 |messages||메세지 리스트<br>`messageId`, `isMine`, `sender`, `contents`로 구성|
 |messageId|Long|메세지 ID|
@@ -387,6 +389,8 @@ Response
     "time" : "12:30",
     "category": "COUPLE",
     "people": 2,
+    "x":"127.1111",
+    "y":"98.3333",
     "wishPlace": "한강공원",
     "request": "잘 부탁드립니다!",
     "price": null,
